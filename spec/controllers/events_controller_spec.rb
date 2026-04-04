@@ -23,8 +23,8 @@ RSpec.describe Api::V1::EventsController, type: :request do
   end
 
   describe "POST /api/v1/events" do
-    it "creates an event" do
-      event_params = {
+    let(:event_params) do
+      {
         event: {
           title: "Test Event",
           description: "A test event",
@@ -34,15 +34,24 @@ RSpec.describe Api::V1::EventsController, type: :request do
           category: "conference"
         }
       }
+    end
 
-      post "/api/v1/events", params: event_params, headers: auth_headers(attendee)
+    it "allows an organizer to create an event" do
+      post "/api/v1/events", params: event_params, headers: auth_headers(organizer)
 
       expect(response).to have_http_status(:created)
+    end
+
+    it "forbids an attendee from creating an event" do
+      post "/api/v1/events", params: event_params, headers: auth_headers(attendee)
+
+      expect(response).to have_http_status(:forbidden)
+      expect(JSON.parse(response.body)).to eq("error" => "Forbidden")
     end
   end
 
   describe "PUT /api/v1/events/:id" do
-    it "updates an event" do
+    it "allows the owning organizer to update an event" do
       event = create(:event, user: organizer)
 
       put "/api/v1/events/#{event.id}",
@@ -51,15 +60,47 @@ RSpec.describe Api::V1::EventsController, type: :request do
 
       expect(response).to have_http_status(:ok)
     end
+
+    it "forbids another organizer from updating an event" do
+      other_organizer = create(:user, :organizer)
+      event = create(:event, user: organizer)
+
+      put "/api/v1/events/#{event.id}",
+        params: { event: { title: "Updated Title" } },
+        headers: auth_headers(other_organizer)
+
+      expect(response).to have_http_status(:forbidden)
+      expect(JSON.parse(response.body)).to eq("error" => "Forbidden")
+    end
+
+    it "forbids an attendee from updating an event" do
+      event = create(:event, user: organizer)
+
+      put "/api/v1/events/#{event.id}",
+        params: { event: { title: "Updated Title" } },
+        headers: auth_headers(attendee)
+
+      expect(response).to have_http_status(:forbidden)
+      expect(JSON.parse(response.body)).to eq("error" => "Forbidden")
+    end
   end
 
   describe "DELETE /api/v1/events/:id" do
-    it "deletes an event" do
+    it "allows the owning organizer to delete an event" do
       event = create(:event, user: organizer)
 
       delete "/api/v1/events/#{event.id}", headers: auth_headers(organizer)
 
       expect(response).to have_http_status(:no_content)
+    end
+
+    it "forbids an attendee from deleting an event" do
+      event = create(:event, user: organizer)
+
+      delete "/api/v1/events/#{event.id}", headers: auth_headers(attendee)
+
+      expect(response).to have_http_status(:forbidden)
+      expect(JSON.parse(response.body)).to eq("error" => "Forbidden")
     end
   end
 end

@@ -8,7 +8,7 @@ class ApplicationController < ActionController::API
     token = header&.split(" ")&.last
 
     begin
-      decoded = JWT.decode(token, Rails.application.credentials.secret_key_base, true, algorithm: "HS256")
+      decoded = JWT.decode(token, jwt_secret, true, algorithm: "HS256")
       @current_user = User.find(decoded[0]["user_id"])
     rescue JWT::DecodeError, ActiveRecord::RecordNotFound
       render json: { error: "Unauthorized" }, status: :unauthorized
@@ -17,5 +17,10 @@ class ApplicationController < ActionController::API
 
   def current_user
     @current_user
+  end
+
+  def jwt_secret
+    Rails.application.credentials.secret_key_base.presence ||
+      Rails.application.secret_key_base
   end
 end

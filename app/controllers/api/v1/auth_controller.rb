@@ -4,11 +4,10 @@ module Api
       skip_before_action :authenticate_user!, only: [:register, :login]
 
       def register
-        user = User.new(register_params)
+        user = User.new(user_params)
 
         if user.save
-          token = user.generate_jwt
-          render json: { token: token, user: { id: user.id, name: user.name, email: user.email, role: user.role } }, status: :created
+          render json: auth_payload(user), status: :created
         else
           render json: { errors: user.errors.full_messages }, status: :unprocessable_entity
         end
@@ -18,21 +17,28 @@ module Api
         user = User.find_by(email: params[:email])
 
         if user&.authenticate(params[:password])
-          token = user.generate_jwt
-          render json: { token: token, user: { id: user.id, name: user.name, email: user.email, role: user.role } }
+          render json: auth_payload(user)
         else
-          if user
-            render json: { error: "Invalid password" }, status: :unauthorized
-          else
-            render json: { error: "No account found with that email" }, status: :unauthorized
-          end
+          render json: { error: "Invalid email or password" }, status: :unauthorized
         end
       end
 
       private
 
-      def register_params
-        params.permit(:name, :email, :password, :password_confirmation, :role, :phone)
+      def user_params
+        params.require(:user).permit(:name, :email, :password, :password_confirmation, :role, :phone)
+      end
+
+      def auth_payload(user)
+        {
+          token: user.generate_jwt,
+          user: {
+            id: user.id,
+            email: user.email,
+            name: user.name,
+            role: user.role
+          }
+        }
       end
     end
   end

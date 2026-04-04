@@ -43,6 +43,8 @@ class Order < ApplicationRecord
   end
 
   def create_pending_payment
+    return unless total_amount.to_d.positive?
+
     Payment.create!(
       order: self,
       amount: total_amount,

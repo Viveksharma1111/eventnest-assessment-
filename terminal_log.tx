@@ -1,0 +1,697 @@
+Script started on Sat Apr  4 15:47:47 2026
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main [49m[33m[39m [K[?1h=[?2004hcclear[?1l>[?2004l
+]2;clear]1;clear[3J[H[2J[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main [49m[33m[39m [K[?1h=[?2004h[7mchmod +x bin/setup && ./bin/setup[27m[33D[27mc[27mh[27mm[27mo[27md[27m [27m+[27mx[27m [27mb[27mi[27mn[27m/[27ms[27me[27mt[27mu[27mp[27m [27m&[27m&[27m [27m.[27m/[27mb[27mi[27mn[27m/[27ms[27me[27mt[27mu[27mp[?1l>[?2004l
+]2;chmod +x bin/setup && ./bin/setup]1;chmod============================================
+  EventNest — Setup
+============================================
+
+[1/4] Configuring git hooks...
+      AI conversation capture hooks installed.
+
+[2/4] Installing dependencies...
+Fetching gem metadata from https://rubygems.org/...........
+Resolving dependencies...
+WARN: Unresolved or ambiguous specs during Gem::Specification.reset:
+      erb (>= 0)
+      Available/installed versions of this gem:
+      - 6.0.2
+      - 6.0.1
+      - 6.0.0
+      - 5.1.1
+      - 5.0.2
+      - 5.0.1
+      - 4.0.2
+      tsort (>= 0)
+      Available/installed versions of this gem:
+      - 0.2.0
+      - 0.1.1
+WARN: Clearing out unresolved specs. Try 'gem cleanup <gem>'
+Please report a bug if this causes problems.
+[32mFetching bcrypt 3.1.22[0m
+[32mFetching simplecov-html 0.13.2[0m
+[32mFetching redis-client 0.28.0[0m
+[32mFetching aasm 5.5.2[0m
+[32mFetching pry 0.16.0[0m
+[32mFetching database_cleaner-active_record 2.2.2[0m
+[32mInstalling bcrypt 3.1.22 with native extensions[0m
+[32mInstalling aasm 5.5.2[0m
+[32mInstalling redis-client 0.28.0[0m
+[32mInstalling pry 0.16.0[0m
+[32mInstalling simplecov-html 0.13.2[0m
+[32mInstalling database_cleaner-active_record 2.2.2[0m
+rbenv: cannot rehash: /Users/vivek/.rbenv/shims/.rbenv-shim exists
+[32mFetching pry-rails 0.3.11[0m
+[32mInstalling pry-rails 0.3.11[0m
+[32mBundle complete! 19 Gemfile dependencies, 102 gems now installed.[0m
+[32mUse `bundle info [gemname]` to see where a bundled gem is installed.[0m
+
+[3/4] Setting up database...
+Usage:
+  rails new APP_PATH [options]
+
+Options:
+                 [--skip-namespace]                                            # Skip namespace (affects only isolated engines)
+                                                                               # Default: false
+                 [--skip-collision-check]                                      # Skip collision check
+                                                                               # Default: false
+  -r,            [--ruby=PATH]                                                 # Path to the Ruby binary of your choice
+                                                                               # Default: /Users/vivek/.rbenv/versions/3.2.2/bin/ruby
+  -n,            [--name=NAME]                                                 # Name of the app
+  -m,            [--template=TEMPLATE]                                         # Path to some application template (can be a filesystem path or URL)
+  -d,            [--database=DATABASE]                                         # Preconfigure for selected database
+                                                                               # Default: sqlite3
+                                                                               # Possible values: mysql, trilogy, postgresql, sqlite3, mariadb-mysql, mariadb-trilogy
+  -G,            [--skip-git]                                                  # Skip git init, .gitignore and .gitattributes
+                 [--skip-docker]                                               # Skip Dockerfile, .dockerignore and bin/docker-entrypoint
+                 [--skip-keeps]                                                # Skip source control .keep files
+  -M,            [--skip-action-mailer]                                        # Skip Action Mailer files
+                 [--skip-action-mailbox]                                       # Skip Action Mailbox gem
+                 [--skip-action-text]                                          # Skip Action Text gem
+  -O,            [--skip-active-record]                                        # Skip Active Record files
+                 [--skip-active-job]                                           # Skip Active Job
+                 [--skip-active-storage]                                       # Skip Active Storage files
+  -C,            [--skip-action-cable]                                         # Skip Action Cable files
+  -A,            [--skip-asset-pipeline]                                       # Indicates when to generate skip asset pipeline
+  -J, --skip-js, [--skip-javascript]                                           # Skip JavaScript files
+                 [--skip-hotwire]                                              # Skip Hotwire integration
+                 [--skip-jbuilder]                                             # Skip jbuilder gem
+  -T,            [--skip-test]                                                 # Skip test files
+                 [--skip-system-test]                                          # Skip system test files
+                 [--skip-bootsnap]                                             # Skip bootsnap gem
+                 [--skip-dev-gems]                                             # Skip development gems (e.g., web-console)
+                 [--skip-thruster]                                             # Skip Thruster setup
+                 [--skip-rubocop]                                              # Skip RuboCop setup
+                 [--skip-brakeman]                                             # Skip brakeman setup
+                 [--skip-ci]                                                   # Skip GitHub CI files
+                 [--skip-kamal]                                                # Skip Kamal setup
+                 [--skip-solid]                                                # Skip Solid Cache, Queue, and Cable setup
+                 [--dev], [--no-dev], [--skip-dev]                             # Set up the application with Gemfile pointing to your Rails checkout
+                 [--devcontainer], [--no-devcontainer], [--skip-devcontainer]  # Generate devcontainer files
+                 [--edge], [--no-edge], [--skip-edge]                          # Set up the application with a Gemfile pointing to the 8-0-stable branch on the Rails repository
+  --master,      [--main], [--no-main], [--skip-main]                          # Set up the application with Gemfile pointing to Rails repository main branch
+                 [--rc=RC]                                                     # Path to file containing extra configuration options for rails command
+                 [--no-rc]                                                     # Skip loading of extra configuration options from .railsrc file
+                 [--api], [--no-api], [--skip-api]                             # Preconfigure smaller stack for API only apps
+                                                                               # Default: false
+                 [--minimal], [--no-minimal], [--skip-minimal]                 # Preconfigure a minimal rails app
+  -j, --js,      [--javascript=JAVASCRIPT]                                     # Choose JavaScript approach
+                                                                               # Default: importmap
+                                                                               # Possible values: importmap, bun, webpack, esbuild, rollup
+  -c,            [--css=CSS]                                                   # Choose CSS processor. Check https://github.com/rails/cssbundling-rails for more options
+                                                                               # Possible values: tailwind, bootstrap, bulma, postcss, sass
+  -B,            [--skip-bundle]                                               # Don't run bundle install
+                 [--skip-decrypted-diffs]                                      # Don't configure git to show decrypted diffs of encrypted credentials
+
+Runtime options:
+  -f, [--force]                                      # Overwrite files that already exist
+  -p, [--pretend], [--no-pretend], [--skip-pretend]  # Run but do not make any changes
+  -q, [--quiet], [--no-quiet], [--skip-quiet]        # Suppress status output
+  -s, [--skip], [--no-skip], [--skip-skip]           # Skip files that already exist
+
+Rails options:
+  -h, [--help], [--no-help], [--skip-help]           # Show this help message and quit
+  -v, [--version], [--no-version], [--skip-version]  # Show Rails version number and quit
+
+Description:
+    The `rails new` command creates a new Rails application with a default
+    directory structure and configuration at the path you specify.
+
+    You can specify extra command-line arguments to be used every time
+    `rails new` runs in the .railsrc configuration file in your home directory,
+    or in $XDG_CONFIG_HOME/rails/railsrc if XDG_CONFIG_HOME is set.
+
+    Note that the arguments specified in the .railsrc file don't affect the
+    default values shown above in this help message.
+
+    You can specify which version to use when creating a new rails application 
+    using `rails _<version>_ new`.
+
+Examples:
+    `rails new ~/Code/Ruby/weblog`
+
+    This generates a new Rails app in ~/Code/Ruby/weblog.
+
+    `rails _<version>_ new weblog`
+
+    This generates a new Rails app with the provided version in ./weblog.
+
+    `rails new weblog --api`
+
+    This generates a new Rails app in API mode in ./weblog.
+
+    `rails new weblog --skip-action-mailer`
+
+    This generates a new Rails app without Action Mailer in ./weblog.
+    Any part of Rails can be skipped during app generation.
+
+[4/4] Running test suite to verify setup...
+
+An error occurred while loading ./spec/controllers/events_controller_spec.rb.[31m - Did you mean?
+                    rspec ./spec/controllers/orders_controller_spec.rb
+[0m
+[31mFailure/Error: [0mrequire [31m[1;31m"[0m[31mspec_helper[1;31m"[0m[31m[0m[0m
+[31m[0m
+[31mLoadError:[0m
+[31m  cannot load such file -- spec_helper[0m
+[36m# ./spec/rails_helper.rb:1:in `<top (required)>'[0m
+[36m# ./spec/controllers/events_controller_spec.rb:1:in `<top (required)>'[0m
+
+An error occurred while loading ./spec/controllers/orders_controller_spec.rb.[31m - Did you mean?
+                    rspec ./spec/controllers/events_controller_spec.rb
+[0m
+[31mFailure/Error: [0mrequire [31m[1;31m"[0m[31mspec_helper[1;31m"[0m[31m[0m[0m
+[31m[0m
+[31mLoadError:[0m
+[31m  cannot load such file -- spec_helper[0m
+[36m# ./spec/rails_helper.rb:1:in `<top (required)>'[0m
+[36m# ./spec/controllers/orders_controller_spec.rb:1:in `<top (required)>'[0m
+
+An error occurred while loading ./spec/models/event_spec.rb.[31m - Did you mean?
+                    rspec ./spec/models/order_spec.rb
+[0m
+[31mFailure/Error: [0mrequire [31m[1;31m"[0m[31mspec_helper[1;31m"[0m[31m[0m[0m
+[31m[0m
+[31mLoadError:[0m
+[31m  cannot load such file -- spec_helper[0m
+[36m# ./spec/rails_helper.rb:1:in `<top (required)>'[0m
+[36m# ./spec/models/event_spec.rb:1:in `<top (required)>'[0m
+
+An error occurred while loading ./spec/models/order_spec.rb.[31m - Did you mean?
+                    rspec ./spec/models/event_spec.rb
+[0m
+[31mFailure/Error: [0mrequire [31m[1;31m"[0m[31mspec_helper[1;31m"[0m[31m[0m[0m
+[31m[0m
+[31mLoadError:[0m
+[31m  cannot load such file -- spec_helper[0m
+[36m# ./spec/rails_helper.rb:1:in `<top (required)>'[0m
+[36m# ./spec/models/order_spec.rb:1:in `<top (required)>'[0m
+
+An error occurred while loading ./spec/models/ticket_tier_spec.rb.[31m - Did you mean?
+                    rspec ./spec/models/event_spec.rb
+[0m
+[31mFailure/Error: [0mrequire [31m[1;31m"[0m[31mspec_helper[1;31m"[0m[31m[0m[0m
+[31m[0m
+[31mLoadError:[0m
+[31m  cannot load such file -- spec_helper[0m
+[36m# ./spec/rails_helper.rb:1:in `<top (required)>'[0m
+[36m# ./spec/models/ticket_tier_spec.rb:1:in `<top (required)>'[0m
+No examples found.
+
+
+Finished in 0.00002 seconds (files took 0.09299 seconds to load)
+[31m0 examples, 0 failures, 5 errors occurred outside of examples[0m
+
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main [49m[33m[39m [K[?1h=[?2004hbbnb bundle exec rsec   pec[?1l>[?2004l
+]2;bundle exec rspec]1;bundle
+An error occurred while loading ./spec/controllers/events_controller_spec.rb.[31m - Did you mean?
+                    rspec ./spec/controllers/orders_controller_spec.rb
+[0m
+[31mFailure/Error: [0mrequire [31m[1;31m"[0m[31mspec_helper[1;31m"[0m[31m[0m[0m
+[31m[0m
+[31mLoadError:[0m
+[31m  cannot load such file -- spec_helper[0m
+[36m# ./spec/rails_helper.rb:1:in `<top (required)>'[0m
+[36m# ./spec/controllers/events_controller_spec.rb:1:in `<top (required)>'[0m
+
+An error occurred while loading ./spec/controllers/orders_controller_spec.rb.[31m - Did you mean?
+                    rspec ./spec/controllers/events_controller_spec.rb
+[0m
+[31mFailure/Error: [0mrequire [31m[1;31m"[0m[31mspec_helper[1;31m"[0m[31m[0m[0m
+[31m[0m
+[31mLoadError:[0m
+[31m  cannot load such file -- spec_helper[0m
+[36m# ./spec/rails_helper.rb:1:in `<top (required)>'[0m
+[36m# ./spec/controllers/orders_controller_spec.rb:1:in `<top (required)>'[0m
+
+An error occurred while loading ./spec/models/event_spec.rb.[31m - Did you mean?
+                    rspec ./spec/models/order_spec.rb
+[0m
+[31mFailure/Error: [0mrequire [31m[1;31m"[0m[31mspec_helper[1;31m"[0m[31m[0m[0m
+[31m[0m
+[31mLoadError:[0m
+[31m  cannot load such file -- spec_helper[0m
+[36m# ./spec/rails_helper.rb:1:in `<top (required)>'[0m
+[36m# ./spec/models/event_spec.rb:1:in `<top (required)>'[0m
+
+An error occurred while loading ./spec/models/order_spec.rb.[31m - Did you mean?
+                    rspec ./spec/models/event_spec.rb
+[0m
+[31mFailure/Error: [0mrequire [31m[1;31m"[0m[31mspec_helper[1;31m"[0m[31m[0m[0m
+[31m[0m
+[31mLoadError:[0m
+[31m  cannot load such file -- spec_helper[0m
+[36m# ./spec/rails_helper.rb:1:in `<top (required)>'[0m
+[36m# ./spec/models/order_spec.rb:1:in `<top (required)>'[0m
+
+An error occurred while loading ./spec/models/ticket_tier_spec.rb.[31m - Did you mean?
+                    rspec ./spec/models/event_spec.rb
+[0m
+[31mFailure/Error: [0mrequire [31m[1;31m"[0m[31mspec_helper[1;31m"[0m[31m[0m[0m
+[31m[0m
+[31mLoadError:[0m
+[31m  cannot load such file -- spec_helper[0m
+[36m# ./spec/rails_helper.rb:1:in `<top (required)>'[0m
+[36m# ./spec/models/ticket_tier_spec.rb:1:in `<top (required)>'[0m
+No examples found.
+
+
+Finished in 0.00002 seconds (files took 0.06818 seconds to load)
+[31m0 examples, 0 failures, 5 errors occurred outside of examples[0m
+
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main [49m[33m[39m [K[?1h=[?2004hrrails s [?1l>[?2004l
+]2;rails s]1;railsUsage:
+  rails new APP_PATH [options]
+
+Options:
+                 [--skip-namespace]                                            # Skip namespace (affects only isolated engines)
+                                                                               # Default: false
+                 [--skip-collision-check]                                      # Skip collision check
+                                                                               # Default: false
+  -r,            [--ruby=PATH]                                                 # Path to the Ruby binary of your choice
+                                                                               # Default: /Users/vivek/.rbenv/versions/3.2.2/bin/ruby
+  -n,            [--name=NAME]                                                 # Name of the app
+  -m,            [--template=TEMPLATE]                                         # Path to some application template (can be a filesystem path or URL)
+  -d,            [--database=DATABASE]                                         # Preconfigure for selected database
+                                                                               # Default: sqlite3
+                                                                               # Possible values: mysql, trilogy, postgresql, sqlite3, mariadb-mysql, mariadb-trilogy
+  -G,            [--skip-git]                                                  # Skip git init, .gitignore and .gitattributes
+                 [--skip-docker]                                               # Skip Dockerfile, .dockerignore and bin/docker-entrypoint
+                 [--skip-keeps]                                                # Skip source control .keep files
+  -M,            [--skip-action-mailer]                                        # Skip Action Mailer files
+                 [--skip-action-mailbox]                                       # Skip Action Mailbox gem
+                 [--skip-action-text]                                          # Skip Action Text gem
+  -O,            [--skip-active-record]                                        # Skip Active Record files
+                 [--skip-active-job]                                           # Skip Active Job
+                 [--skip-active-storage]                                       # Skip Active Storage files
+  -C,            [--skip-action-cable]                                         # Skip Action Cable files
+  -A,            [--skip-asset-pipeline]                                       # Indicates when to generate skip asset pipeline
+  -J, --skip-js, [--skip-javascript]                                           # Skip JavaScript files
+                 [--skip-hotwire]                                              # Skip Hotwire integration
+                 [--skip-jbuilder]                                             # Skip jbuilder gem
+  -T,            [--skip-test]                                                 # Skip test files
+                 [--skip-system-test]                                          # Skip system test files
+                 [--skip-bootsnap]                                             # Skip bootsnap gem
+                 [--skip-dev-gems]                                             # Skip development gems (e.g., web-console)
+                 [--skip-thruster]                                             # Skip Thruster setup
+                 [--skip-rubocop]                                              # Skip RuboCop setup
+                 [--skip-brakeman]                                             # Skip brakeman setup
+                 [--skip-ci]                                                   # Skip GitHub CI files
+                 [--skip-kamal]                                                # Skip Kamal setup
+                 [--skip-solid]                                                # Skip Solid Cache, Queue, and Cable setup
+                 [--dev], [--no-dev], [--skip-dev]                             # Set up the application with Gemfile pointing to your Rails checkout
+                 [--devcontainer], [--no-devcontainer], [--skip-devcontainer]  # Generate devcontainer files
+                 [--edge], [--no-edge], [--skip-edge]                          # Set up the application with a Gemfile pointing to the 8-0-stable branch on the Rails repository
+  --master,      [--main], [--no-main], [--skip-main]                          # Set up the application with Gemfile pointing to Rails repository main branch
+                 [--rc=RC]                                                     # Path to file containing extra configuration options for rails command
+                 [--no-rc]                                                     # Skip loading of extra configuration options from .railsrc file
+                 [--api], [--no-api], [--skip-api]                             # Preconfigure smaller stack for API only apps
+                                                                               # Default: false
+                 [--minimal], [--no-minimal], [--skip-minimal]                 # Preconfigure a minimal rails app
+  -j, --js,      [--javascript=JAVASCRIPT]                                     # Choose JavaScript approach
+                                                                               # Default: importmap
+                                                                               # Possible values: importmap, bun, webpack, esbuild, rollup
+  -c,            [--css=CSS]                                                   # Choose CSS processor. Check https://github.com/rails/cssbundling-rails for more options
+                                                                               # Possible values: tailwind, bootstrap, bulma, postcss, sass
+  -B,            [--skip-bundle]                                               # Don't run bundle install
+                 [--skip-decrypted-diffs]                                      # Don't configure git to show decrypted diffs of encrypted credentials
+
+Runtime options:
+  -f, [--force]                                      # Overwrite files that already exist
+  -p, [--pretend], [--no-pretend], [--skip-pretend]  # Run but do not make any changes
+  -q, [--quiet], [--no-quiet], [--skip-quiet]        # Suppress status output
+  -s, [--skip], [--no-skip], [--skip-skip]           # Skip files that already exist
+
+Rails options:
+  -h, [--help], [--no-help], [--skip-help]           # Show this help message and quit
+  -v, [--version], [--no-version], [--skip-version]  # Show Rails version number and quit
+
+Description:
+    The `rails new` command creates a new Rails application with a default
+    directory structure and configuration at the path you specify.
+
+    You can specify extra command-line arguments to be used every time
+    `rails new` runs in the .railsrc configuration file in your home directory,
+    or in $XDG_CONFIG_HOME/rails/railsrc if XDG_CONFIG_HOME is set.
+
+    Note that the arguments specified in the .railsrc file don't affect the
+    default values shown above in this help message.
+
+    You can specify which version to use when creating a new rails application 
+    using `rails _<version>_ new`.
+
+Examples:
+    `rails new ~/Code/Ruby/weblog`
+
+    This generates a new Rails app in ~/Code/Ruby/weblog.
+
+    `rails _<version>_ new weblog`
+
+    This generates a new Rails app with the provided version in ./weblog.
+
+    `rails new weblog --api`
+
+    This generates a new Rails app in API mode in ./weblog.
+
+    `rails new weblog --skip-action-mailer`
+
+    This generates a new Rails app without Action Mailer in ./weblog.
+    Any part of Rails can be skipped during app generation.
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main [49m[33m[39m [K[?1h=[?2004hlls[?1l>[?2004l
+]2;ls -G]1;ls[1m[36mapp[39;49m[0m                [1m[36mdb[39;49m[0m                 Gemfile            REVIEW.md
+[1m[36mbin[39;49m[0m                docker-compose.yml Gemfile.lock       [1m[36mspec[39;49m[0m
+[1m[36mconfig[39;49m[0m             Dockerfile         README.md          terminal_log.tx
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main [49m[33m[39m [K[?1h=[?2004hrrails s [?1l>[?2004l
+]2;rails s]1;railsUsage:
+  rails new APP_PATH [options]
+
+Options:
+                 [--skip-namespace]                                            # Skip namespace (affects only isolated engines)
+                                                                               # Default: false
+                 [--skip-collision-check]                                      # Skip collision check
+                                                                               # Default: false
+  -r,            [--ruby=PATH]                                                 # Path to the Ruby binary of your choice
+                                                                               # Default: /Users/vivek/.rbenv/versions/3.2.2/bin/ruby
+  -n,            [--name=NAME]                                                 # Name of the app
+  -m,            [--template=TEMPLATE]                                         # Path to some application template (can be a filesystem path or URL)
+  -d,            [--database=DATABASE]                                         # Preconfigure for selected database
+                                                                               # Default: sqlite3
+                                                                               # Possible values: mysql, trilogy, postgresql, sqlite3, mariadb-mysql, mariadb-trilogy
+  -G,            [--skip-git]                                                  # Skip git init, .gitignore and .gitattributes
+                 [--skip-docker]                                               # Skip Dockerfile, .dockerignore and bin/docker-entrypoint
+                 [--skip-keeps]                                                # Skip source control .keep files
+  -M,            [--skip-action-mailer]                                        # Skip Action Mailer files
+                 [--skip-action-mailbox]                                       # Skip Action Mailbox gem
+                 [--skip-action-text]                                          # Skip Action Text gem
+  -O,            [--skip-active-record]                                        # Skip Active Record files
+                 [--skip-active-job]                                           # Skip Active Job
+                 [--skip-active-storage]                                       # Skip Active Storage files
+  -C,            [--skip-action-cable]                                         # Skip Action Cable files
+  -A,            [--skip-asset-pipeline]                                       # Indicates when to generate skip asset pipeline
+  -J, --skip-js, [--skip-javascript]                                           # Skip JavaScript files
+                 [--skip-hotwire]                                              # Skip Hotwire integration
+                 [--skip-jbuilder]                                             # Skip jbuilder gem
+  -T,            [--skip-test]                                                 # Skip test files
+                 [--skip-system-test]                                          # Skip system test files
+                 [--skip-bootsnap]                                             # Skip bootsnap gem
+                 [--skip-dev-gems]                                             # Skip development gems (e.g., web-console)
+                 [--skip-thruster]                                             # Skip Thruster setup
+                 [--skip-rubocop]                                              # Skip RuboCop setup
+                 [--skip-brakeman]                                             # Skip brakeman setup
+                 [--skip-ci]                                                   # Skip GitHub CI files
+                 [--skip-kamal]                                                # Skip Kamal setup
+                 [--skip-solid]                                                # Skip Solid Cache, Queue, and Cable setup
+                 [--dev], [--no-dev], [--skip-dev]                             # Set up the application with Gemfile pointing to your Rails checkout
+                 [--devcontainer], [--no-devcontainer], [--skip-devcontainer]  # Generate devcontainer files
+                 [--edge], [--no-edge], [--skip-edge]                          # Set up the application with a Gemfile pointing to the 8-0-stable branch on the Rails repository
+  --master,      [--main], [--no-main], [--skip-main]                          # Set up the application with Gemfile pointing to Rails repository main branch
+                 [--rc=RC]                                                     # Path to file containing extra configuration options for rails command
+                 [--no-rc]                                                     # Skip loading of extra configuration options from .railsrc file
+                 [--api], [--no-api], [--skip-api]                             # Preconfigure smaller stack for API only apps
+                                                                               # Default: false
+                 [--minimal], [--no-minimal], [--skip-minimal]                 # Preconfigure a minimal rails app
+  -j, --js,      [--javascript=JAVASCRIPT]                                     # Choose JavaScript approach
+                                                                               # Default: importmap
+                                                                               # Possible values: importmap, bun, webpack, esbuild, rollup
+  -c,            [--css=CSS]                                                   # Choose CSS processor. Check https://github.com/rails/cssbundling-rails for more options
+                                                                               # Possible values: tailwind, bootstrap, bulma, postcss, sass
+  -B,            [--skip-bundle]                                               # Don't run bundle install
+                 [--skip-decrypted-diffs]                                      # Don't configure git to show decrypted diffs of encrypted credentials
+
+Runtime options:
+  -f, [--force]                                      # Overwrite files that already exist
+  -p, [--pretend], [--no-pretend], [--skip-pretend]  # Run but do not make any changes
+  -q, [--quiet], [--no-quiet], [--skip-quiet]        # Suppress status output
+  -s, [--skip], [--no-skip], [--skip-skip]           # Skip files that already exist
+
+Rails options:
+  -h, [--help], [--no-help], [--skip-help]           # Show this help message and quit
+  -v, [--version], [--no-version], [--skip-version]  # Show Rails version number and quit
+
+Description:
+    The `rails new` command creates a new Rails application with a default
+    directory structure and configuration at the path you specify.
+
+    You can specify extra command-line arguments to be used every time
+    `rails new` runs in the .railsrc configuration file in your home directory,
+    or in $XDG_CONFIG_HOME/rails/railsrc if XDG_CONFIG_HOME is set.
+
+    Note that the arguments specified in the .railsrc file don't affect the
+    default values shown above in this help message.
+
+    You can specify which version to use when creating a new rails application 
+    using `rails _<version>_ new`.
+
+Examples:
+    `rails new ~/Code/Ruby/weblog`
+
+    This generates a new Rails app in ~/Code/Ruby/weblog.
+
+    `rails _<version>_ new weblog`
+
+    This generates a new Rails app with the provided version in ./weblog.
+
+    `rails new weblog --api`
+
+    This generates a new Rails app in API mode in ./weblog.
+
+    `rails new weblog --skip-action-mailer`
+
+    This generates a new Rails app without Action Mailer in ./weblog.
+    Any part of Rails can be skipped during app generation.
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main [49m[33m[39m [K[?1h=[?2004h[7mbundle install[27m[14D[27mb[27mu[27mn[27md[27ml[27me[27m [27mi[27mn[27ms[27mt[27ma[27ml[27ml[?1l>[?2004l
+]2;bundle install]1;bundle[32mBundle complete! 19 Gemfile dependencies, 102 gems now installed.[0m
+[32mUse `bundle info [gemname]` to see where a bundled gem is installed.[0m
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main [49m[33m[39m [K[?1h=[?2004h[7mrails db:create db:migrate db:seed[27m[34D[27mr[27ma[27mi[27ml[27ms[27m [27md[27mb[27m:[27mc[27mr[27me[27ma[27mt[27me[27m [27md[27mb[27m:[27mm[27mi[27mg[27mr[27ma[27mt[27me[27m [27md[27mb[27m:[27ms[27me[27me[27md[?1l>[?2004l
+]2;rails db:create db:migrate db:seed]1;railsUsage:
+  rails new APP_PATH [options]
+
+Options:
+                 [--skip-namespace]                                            # Skip namespace (affects only isolated engines)
+                                                                               # Default: false
+                 [--skip-collision-check]                                      # Skip collision check
+                                                                               # Default: false
+  -r,            [--ruby=PATH]                                                 # Path to the Ruby binary of your choice
+                                                                               # Default: /Users/vivek/.rbenv/versions/3.2.2/bin/ruby
+  -n,            [--name=NAME]                                                 # Name of the app
+  -m,            [--template=TEMPLATE]                                         # Path to some application template (can be a filesystem path or URL)
+  -d,            [--database=DATABASE]                                         # Preconfigure for selected database
+                                                                               # Default: sqlite3
+                                                                               # Possible values: mysql, trilogy, postgresql, sqlite3, mariadb-mysql, mariadb-trilogy
+  -G,            [--skip-git]                                                  # Skip git init, .gitignore and .gitattributes
+                 [--skip-docker]                                               # Skip Dockerfile, .dockerignore and bin/docker-entrypoint
+                 [--skip-keeps]                                                # Skip source control .keep files
+  -M,            [--skip-action-mailer]                                        # Skip Action Mailer files
+                 [--skip-action-mailbox]                                       # Skip Action Mailbox gem
+                 [--skip-action-text]                                          # Skip Action Text gem
+  -O,            [--skip-active-record]                                        # Skip Active Record files
+                 [--skip-active-job]                                           # Skip Active Job
+                 [--skip-active-storage]                                       # Skip Active Storage files
+  -C,            [--skip-action-cable]                                         # Skip Action Cable files
+  -A,            [--skip-asset-pipeline]                                       # Indicates when to generate skip asset pipeline
+  -J, --skip-js, [--skip-javascript]                                           # Skip JavaScript files
+                 [--skip-hotwire]                                              # Skip Hotwire integration
+                 [--skip-jbuilder]                                             # Skip jbuilder gem
+  -T,            [--skip-test]                                                 # Skip test files
+                 [--skip-system-test]                                          # Skip system test files
+                 [--skip-bootsnap]                                             # Skip bootsnap gem
+                 [--skip-dev-gems]                                             # Skip development gems (e.g., web-console)
+                 [--skip-thruster]                                             # Skip Thruster setup
+                 [--skip-rubocop]                                              # Skip RuboCop setup
+                 [--skip-brakeman]                                             # Skip brakeman setup
+                 [--skip-ci]                                                   # Skip GitHub CI files
+                 [--skip-kamal]                                                # Skip Kamal setup
+                 [--skip-solid]                                                # Skip Solid Cache, Queue, and Cable setup
+                 [--dev], [--no-dev], [--skip-dev]                             # Set up the application with Gemfile pointing to your Rails checkout
+                 [--devcontainer], [--no-devcontainer], [--skip-devcontainer]  # Generate devcontainer files
+                 [--edge], [--no-edge], [--skip-edge]                          # Set up the application with a Gemfile pointing to the 8-0-stable branch on the Rails repository
+  --master,      [--main], [--no-main], [--skip-main]                          # Set up the application with Gemfile pointing to Rails repository main branch
+                 [--rc=RC]                                                     # Path to file containing extra configuration options for rails command
+                 [--no-rc]                                                     # Skip loading of extra configuration options from .railsrc file
+                 [--api], [--no-api], [--skip-api]                             # Preconfigure smaller stack for API only apps
+                                                                               # Default: false
+                 [--minimal], [--no-minimal], [--skip-minimal]                 # Preconfigure a minimal rails app
+  -j, --js,      [--javascript=JAVASCRIPT]                                     # Choose JavaScript approach
+                                                                               # Default: importmap
+                                                                               # Possible values: importmap, bun, webpack, esbuild, rollup
+  -c,            [--css=CSS]                                                   # Choose CSS processor. Check https://github.com/rails/cssbundling-rails for more options
+                                                                               # Possible values: tailwind, bootstrap, bulma, postcss, sass
+  -B,            [--skip-bundle]                                               # Don't run bundle install
+                 [--skip-decrypted-diffs]                                      # Don't configure git to show decrypted diffs of encrypted credentials
+
+Runtime options:
+  -f, [--force]                                      # Overwrite files that already exist
+  -p, [--pretend], [--no-pretend], [--skip-pretend]  # Run but do not make any changes
+  -q, [--quiet], [--no-quiet], [--skip-quiet]        # Suppress status output
+  -s, [--skip], [--no-skip], [--skip-skip]           # Skip files that already exist
+
+Rails options:
+  -h, [--help], [--no-help], [--skip-help]           # Show this help message and quit
+  -v, [--version], [--no-version], [--skip-version]  # Show Rails version number and quit
+
+Description:
+    The `rails new` command creates a new Rails application with a default
+    directory structure and configuration at the path you specify.
+
+    You can specify extra command-line arguments to be used every time
+    `rails new` runs in the .railsrc configuration file in your home directory,
+    or in $XDG_CONFIG_HOME/rails/railsrc if XDG_CONFIG_HOME is set.
+
+    Note that the arguments specified in the .railsrc file don't affect the
+    default values shown above in this help message.
+
+    You can specify which version to use when creating a new rails application 
+    using `rails _<version>_ new`.
+
+Examples:
+    `rails new ~/Code/Ruby/weblog`
+
+    This generates a new Rails app in ~/Code/Ruby/weblog.
+
+    `rails _<version>_ new weblog`
+
+    This generates a new Rails app with the provided version in ./weblog.
+
+    `rails new weblog --api`
+
+    This generates a new Rails app in API mode in ./weblog.
+
+    `rails new weblog --skip-action-mailer`
+
+    This generates a new Rails app without Action Mailer in ./weblog.
+    Any part of Rails can be skipped during app generation.
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main [49m[33m[39m [K[?1h=[?2004hrrails db:migrate[?1l>[?2004l
+]2;rails db:migrate]1;railsbin/rails aborted!
+ActiveRecord::DatabaseConnectionError: There is an issue connecting to your database with your username/password, username: eventnest. (ActiveRecord::DatabaseConnectionError)
+
+Please check your database configuration to ensure the username/password are valid.
+
+
+Caused by:
+PG::ConnectionBad: connection to server at "::1", port 5432 failed: FATAL:  role "eventnest" does not exist (PG::ConnectionBad)
+
+Tasks: TOP => db:migrate
+(See full trace by running task with --trace)
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main ± [49m[33m[39m [K[?1h=[?2004hrails db:migrate[?1l>[?2004l
+]2;rails db:migrate]1;railsbin/rails aborted!
+ActiveRecord::ConnectionNotEstablished: connection to server at "::1", port 5434 failed: Connection refused (ActiveRecord::ConnectionNotEstablished)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "127.0.0.1", port 5434 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+
+Caused by:
+PG::ConnectionBad: connection to server at "::1", port 5434 failed: Connection refused (PG::ConnectionBad)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "127.0.0.1", port 5434 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+Tasks: TOP => db:migrate
+(See full trace by running task with --trace)
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main ± [49m[33m[39m [K[?1h=[?2004hrrails db:migrate[?1l>[?2004l
+]2;rails db:migrate]1;railsbin/rails aborted!
+ActiveRecord::ConnectionNotEstablished: connection to server at "::1", port 5434 failed: Connection refused (ActiveRecord::ConnectionNotEstablished)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "127.0.0.1", port 5434 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+
+Caused by:
+PG::ConnectionBad: connection to server at "::1", port 5434 failed: Connection refused (PG::ConnectionBad)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "127.0.0.1", port 5434 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+Tasks: TOP => db:migrate
+(See full trace by running task with --trace)
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main ± [49m[33m[39m [K[?1h=[?2004hrails db:migrate[?1l>[?2004l
+]2;rails db:migrate]1;railsbin/rails aborted!
+ActiveRecord::NoDatabaseError: We could not find your database: eventnest_development. Available database configurations can be found in config/database.yml. (ActiveRecord::NoDatabaseError)
+
+To resolve this error:
+
+- Did you not create the database, or did you delete it? To create the database, run:
+
+    bin/rails db:create
+
+- Has the database name changed? Verify that config/database.yml contains the correct database name.
+
+
+Caused by:
+PG::ConnectionBad: connection to server at "::1", port 5432 failed: FATAL:  database "eventnest_development" does not exist (PG::ConnectionBad)
+
+Tasks: TOP => db:migrate
+(See full trace by running task with --trace)
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main ± [49m[33m[39m [K[?1h=[?2004hrrails db:create[?1l>[?2004l
+]2;rails db:create]1;railsCreated database 'eventnest_development'
+Created database 'eventnest_test'
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main ± [49m[33m[39m [K[?1h=[?2004hrails db:createmigrate[?1l>[?2004l
+]2;rails db:migrate]1;rails[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main ± [49m[33m[39m [K[?1h=[?2004hrrails s[?1l>[?2004l
+]2;rails s]1;rails=> Booting Puma
+=> Rails 7.1.6 application starting in development 
+=> Run `bin/rails server --help` for more startup options
+Puma starting in single mode...
+* Puma version: 6.6.1 ("Return to Forever")
+* Ruby version: ruby 3.2.2 (2023-03-30 revision e51014f9c0) [arm64-darwin24]
+*  Min threads: 0
+*  Max threads: 5
+*  Environment: development
+*          PID: 70678
+* Listening on http://127.0.0.1:3000
+* Listening on http://[::1]:3000
+Use Ctrl-C to stop
+^C- Gracefully stopping, waiting for requests to finish
+=== puma shutdown: 2026-04-04 16:32:58 +0530 ===
+- Goodbye!
+Exiting
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main ± [49m[33m[39m [K[?1h=[?2004hrrails db:seed[?1l>[?2004l
+]2;rails db:seed]1;railsSeeding database...
+bin/rails aborted!
+ActiveRecord::StatementInvalid: PG::UndefinedTable: ERROR:  relation "users" does not exist (ActiveRecord::StatementInvalid)
+LINE 10:  WHERE a.attrelid = '"users"'::regclass
+                             ^
+/Users/vivek/Downloads/Assesment/eventnest-assessment-/db/seeds.rb:7:in `<main>'
+
+Caused by:
+PG::UndefinedTable: ERROR:  relation "users" does not exist (PG::UndefinedTable)
+LINE 10:  WHERE a.attrelid = '"users"'::regclass
+                             ^
+/Users/vivek/Downloads/Assesment/eventnest-assessment-/db/seeds.rb:7:in `<main>'
+Tasks: TOP => db:seed
+(See full trace by running task with --trace)
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main ± [49m[33m[39m [K[?1h=[?2004hcclear[?1l>[?2004l
+]2;clear]1;clear[3J[H[2J[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main ± [49m[33m[39m [K[?1h=[?2004hggit status[?1l>[?2004l
+]2;git status]1;gitOn branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   app/controllers/api/v1/auth_controller.rb[m
+	[31mmodified:   app/controllers/api/v1/events_controller.rb[m
+	[31mmodified:   app/controllers/api/v1/orders_controller.rb[m
+	[31mmodified:   app/controllers/api/v1/ticket_tiers_controller.rb[m
+	[31mmodified:   app/controllers/application_controller.rb[m
+	[31mmodified:   app/models/order.rb[m
+	[31mmodified:   app/models/user.rb[m
+	[31mmodified:   config/database.yml[m
+	[31mmodified:   spec/controllers/events_controller_spec.rb[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31m.rspec_status[m
+	[31mGemfile.lock[m
+	[31mREVIEW.md[m
+	[31mRakefile[m
+	[31mapp/jobs/[m
+	[31mapp/mailers/[m
+	[31mbin/rails[m
+	[31mconfig.ru[m
+	[31mconfig/application.rb[m
+	[31mconfig/boot.rb[m
+	[31mconfig/environment.rb[m
+	[31mconfig/environments/[m
+	[31mspec/spec_helper.rb[m
+	[31mterminal_log.tx[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main ± [49m[33m[39m [K[?1h=[?2004hggit 
