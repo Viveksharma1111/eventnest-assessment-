@@ -1,4 +1,4 @@
-ActiveRecord::Schema[7.1].define(version: 2024_12_15_000006) do
+ActiveRecord::Schema[7.1].define(version: 2026_04_04_170000) do
   enable_extension "plpgsql"
 
   create_table "users", force: :cascade do |t|
@@ -25,6 +25,16 @@ ActiveRecord::Schema[7.1].define(version: 2024_12_15_000006) do
     t.integer "max_capacity"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+  end
+
+  create_table "bookmarks", force: :cascade do |t|
+    t.bigint "user_id", null: false
+    t.bigint "event_id", null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["event_id"], name: "index_bookmarks_on_event_id"
+    t.index ["user_id", "event_id"], name: "index_bookmarks_on_user_id_and_event_id", unique: true
+    t.index ["user_id"], name: "index_bookmarks_on_user_id"
   end
 
   create_table "ticket_tiers", force: :cascade do |t|
@@ -68,4 +78,7 @@ ActiveRecord::Schema[7.1].define(version: 2024_12_15_000006) do
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
   end
+
+  add_foreign_key "bookmarks", "events"
+  add_foreign_key "bookmarks", "users"
 end

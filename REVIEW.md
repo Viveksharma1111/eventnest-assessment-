@@ -195,6 +195,65 @@ Content-Type: application/json; charset=utf-8
 
 Result: the same attendee request that previously created organizer-owned event data is now rejected by the API.
 
+## Bookmark Feature Proof
+
+The commands below were run against the live app on `http://127.0.0.1:3001` after implementing the bookmark feature.
+
+### 1. Bookmark created successfully
+
+Command:
+
+```bash
+curl -s -i -X POST http://127.0.0.1:3001/api/v1/events/1/bookmark \
+  -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJleHAiOjE3NzUzODg3Njd9.lXWfiz7iMCKSa9ZYZvpnSWm3IItKYdBAXLs_IqJw-6E'
+```
+
+Response:
+
+```http
+HTTP/1.1 201 Created
+Content-Type: application/json; charset=utf-8
+
+{"id":1,"event_id":1,"created_at":"2026-04-04T11:33:49.486Z","event":{"id":1,"title":"Bookmark Proof Event","description":"Used for review proof","venue":"Proof Venue, Mumbai","city":"Mumbai","starts_at":"2026-05-01T10:00:00.000Z","ends_at":"2026-05-01T13:00:00.000Z","status":"draft","category":"conference"}}
+```
+
+### 2. Duplicate bookmark rejected
+
+Command:
+
+```bash
+curl -s -i -X POST http://127.0.0.1:3001/api/v1/events/1/bookmark \
+  -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJleHAiOjE3NzUzODg3Njd9.lXWfiz7iMCKSa9ZYZvpnSWm3IItKYdBAXLs_IqJw-6E'
+```
+
+Response:
+
+```http
+HTTP/1.1 422 Unprocessable Content
+Content-Type: application/json; charset=utf-8
+
+{"errors":["Event has already been taken"]}
+```
+
+### 3. Full test suite passing with bookmark tests
+
+Command:
+
+```bash
+DATABASE_HOST=/tmp DATABASE_PORT=5433 DATABASE_USER=vivek RBENV_VERSION=3.2.2 ~/.rbenv/shims/bundle exec rspec
+```
+
+Response:
+
+```text
+./Users/vivek/.rbenv/versions/3.2.2/lib/ruby/gems/3.2.0/gems/actionpack-7.1.6/lib/action_controller/metal/rendering.rb:207: warning: Status code :unprocessable_entity is deprecated and will be removed in a future version of Rack. Please use :unprocessable_content instead.
+/Users/vivek/.rbenv/versions/3.2.2/lib/ruby/gems/3.2.0/gems/rspec-rails-6.1.5/lib/rspec/rails/matchers/have_http_status.rb:219: warning: Status code :unprocessable_entity is deprecated and will be removed in a future version of Rack. Please use :unprocessable_content instead.
+...............................................
+
+Finished in 4.21 seconds (files took 0.85296 seconds to load)
+48 examples, 0 failures
+```
+
 ## 6. Synchronous side effects and artificial delay will hurt request latency
 
 - Category: Performance

@@ -694,4 +694,1172 @@ Untracked files:
 	[31mterminal_log.tx[m
 
 no changes added to commit (use "git add" and/or "git commit -a")
-[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main ± [49m[33m[39m [K[?1h=[?2004hggit 
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main ± [49m[33m[39m [K[?1h=[?2004hggit add .[?1l>[?2004l
+]2;git add .]1;git[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main ✚ [49m[33m[39m [K[?1h=[?2004hiigt status[?1l>[?2004l
+]2;igt status]1;igtzsh: command not found: igt
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main ✚ [49m[33m[39m [K[?1h=[?2004hggit status[?1l>[?2004l
+]2;git status]1;gitOn branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mnew file:   .rspec_status[m
+	[32mnew file:   Gemfile.lock[m
+	[32mnew file:   REVIEW.md[m
+	[32mnew file:   Rakefile[m
+	[32mmodified:   app/controllers/api/v1/auth_controller.rb[m
+	[32mmodified:   app/controllers/api/v1/events_controller.rb[m
+	[32mmodified:   app/controllers/api/v1/orders_controller.rb[m
+	[32mmodified:   app/controllers/api/v1/ticket_tiers_controller.rb[m
+	[32mmodified:   app/controllers/application_controller.rb[m
+	[32mnew file:   app/jobs/application_job.rb[m
+	[32mnew file:   app/jobs/crm_sync_job.rb[m
+	[32mnew file:   app/jobs/search_index_job.rb[m
+	[32mnew file:   app/mailers/application_mailer.rb[m
+	[32mnew file:   app/mailers/user_mailer.rb[m
+	[32mmodified:   app/models/order.rb[m
+	[32mmodified:   app/models/user.rb[m
+	[32mnew file:   bin/rails[m
+	[32mnew file:   config.ru[m
+	[32mnew file:   config/application.rb[m
+	[32mnew file:   config/boot.rb[m
+	[32mmodified:   config/database.yml[m
+	[32mnew file:   config/environment.rb[m
+	[32mnew file:   config/environments/development.rb[m
+	[32mnew file:   config/environments/production.rb[m
+	[32mnew file:   config/environments/test.rb[m
+	[32mmodified:   spec/controllers/events_controller_spec.rb[m
+	[32mnew file:   spec/spec_helper.rb[m
+	[32mnew file:   terminal_log.tx[m
+
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m  main ✚ [49m[33m[39m [K[?1h=[?2004hggit commi t -m""[7mR[7mestore missing Rails skeleton, fix test/runtime setup, and b[7ml[7mock attendees from managing events[27m"[K[A[16D[27mR[27me[27ms[27mt[27mo[27mr[27me[27m [27mm[27mi[27ms[27ms[27mi[27mn[27mg[27m [27mR[27ma[27mi[27ml[27ms[27m [27ms[27mk[27me[27ml[27me[27mt[27mo[27mn[27m,[27m [27mf[27mi[27mx[27m [27mt[27me[27ms[27mt[27m/[27mr[27mu[27mn[27mt[27mi[27mm[27me[27m [27ms[27me[27mt[27mu[27mp[27m,[27m [27ma[27mn[27md[27m [27mbl[27mo[27mc[27mk[27m [27ma[27mt[27mt[27me[27mn[27md[27me[27me[27ms[27m [27mf[27mr[27mo[27mm[27m [27mm[27ma[27mn[27ma[27mg[27mi[27mn[27mg[27m [27me[27mv[27me[27mn[27mt[27ms[?1l>[?2004l
+]2;git commit ]1;git[main f07d6f9] Restore missing Rails skeleton, fix test/runtime setup, and block attendees from managing events
+ 28 files changed, 1610 insertions(+), 198 deletions(-)
+ create mode 100644 .rspec_status
+ create mode 100644 Gemfile.lock
+ create mode 100644 REVIEW.md
+ create mode 100644 Rakefile
+ create mode 100644 app/jobs/application_job.rb
+ create mode 100644 app/jobs/crm_sync_job.rb
+ create mode 100644 app/jobs/search_index_job.rb
+ create mode 100644 app/mailers/application_mailer.rb
+ create mode 100644 app/mailers/user_mailer.rb
+ create mode 100755 bin/rails
+ create mode 100644 config.ru
+ create mode 100644 config/application.rb
+ create mode 100644 config/boot.rb
+ create mode 100644 config/environment.rb
+ create mode 100644 config/environments/development.rb
+ create mode 100644 config/environments/production.rb
+ create mode 100644 config/environments/test.rb
+ create mode 100644 spec/spec_helper.rb
+ create mode 100644 terminal_log.tx
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ± [49m[33m[39m [K[?1h=[?2004hggit status[?1l>[?2004l
+]2;git status]1;gitOn branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   terminal_log.tx[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ± [49m[33m[39m [K[?1h=[?2004hggit [7mcurl -i -X POST http://localhost:3000/api/v1/events \[27m
+[7m  -H "Content-Type: application/json" \[27m[K
+[7m  -H "Authorization: Bearer '"$ATTENDEE_TOKEN"'" \[27m[K
+[7m  -d '{[27m[K
+[7m    "event": {[27m[K
+[7m      "title": "Unauthorized Attendee Event",[27m[K
+[7m      "description": "This should not be allowed",[27m[K
+[7m      "venue": "Test Venue, Mumbai",[27m[K
+[7m      "starts_at": "2026-05-01T10:00:00Z",[27m[K
+[7m      "ends_at": "2026-05-01T13:00:00Z",[27m[K
+[7m      "category": "conference"[27m[K
+[7m    }[27m[K[11A[4C[27mc[27mu[27mr[27ml[27m [27m-[27mi[27m [27m-[27mX[27m [27mP[27mO[27mS[27mT[27m [27mh[27mt[27mt[27mp[27m:[27m/[27m/[27ml[27mo[27mc[27ma[27ml[27mh[27mo[27ms[27mt[27m:[27m3[27m0[27m0[27m0[27m/[27ma[27mp[27mi[27m/[27mv[27m1[27m/[27me[27mv[27me[27mn[27mt[27ms[27m [27m\[1B[27m [27m [27m-[27mH[27m [27m"[27mC[27mo[27mn[27mt[27me[27mn[27mt[27m-[27mT[27my[27mp[27me[27m:[27m [27ma[27mp[27mp[27ml[27mi[27mc[27ma[27mt[27mi[27mo[27mn[27m/[27mj[27ms[27mo[27mn[27m"[27m [27m\[1B[27m [27m [27m-[27mH[27m [27m"[27mA[27mu[27mt[27mh[27mo[27mr[27mi[27mz[27ma[27mt[27mi[27mo[27mn[27m:[27m [27mB[27me[27ma[27mr[27me[27mr[27m [27m'[27m"[27m$[27mA[27mT[27mT[27mE[27mN[27mD[27mE[27mE[27m_[27mT[27mO[27mK[27mE[27mN[27m"[27m'[27m"[27m [27m\[1B[27m [27m [27m-[27md[27m [27m'[27m{[1B[27m [27m [27m [27m [27m"[27me[27mv[27me[27mn[27mt[27m"[27m:[27m [27m{[1B[27m [27m [27m [27m [27m [27m [27m"[27mt[27mi[27mt[27ml[27me[27m"[27m:[27m [27m"[27mU[27mn[27ma[27mu[27mt[27mh[27mo[27mr[27mi[27mz[27me[27md[27m [27mA[27mt[27mt[27me[27mn[27md[27me[27me[27m [27mE[27mv[27me[27mn[27mt[27m"[27m,[1B[27m [27m [27m [27m [27m [27m [27m"[27md[27me[27ms[27mc[27mr[27mi[27mp[27mt[27mi[27mo[27mn[27m"[27m:[27m [27m"[27mT[27mh[27mi[27ms[27m [27ms[27mh[27mo[27mu[27ml[27md[27m [27mn[27mo[27mt[27m [27mb[27me[27m [27ma[27ml[27ml[27mo[27mw[27me[27md[27m"[27m,[1B[27m [27m [27m [27m [27m [27m [27m"[27mv[27me[27mn[27mu[27me[27m"[27m:[27m [27m"[27mT[27me[27ms[27mt[27m [27mV[27me[27mn[27mu[27me[27m,[27m [27mM[27mu[27mm[27mb[27ma[27mi[27m"[27m,[1B[27m [27m [27m [27m [27m [27m [27m"[27ms[27mt[27ma[27mr[27mt[27ms[27m_[27ma[27mt[27m"[27m:[27m [27m"[27m2[27m0[27m2[27m6[27m-[27m0[27m5[27m-[27m0[27m1[27mT[27m1[27m0[27m:[27m0[27m0[27m:[27m0[27m0[27mZ[27m"[27m,[1B[27m [27m [27m [27m [27m [27m [27m"[27me[27mn[27md[27ms[27m_[27ma[27mt[27m"[27m:[27m [27m"[27m2[27m0[27m2[27m6[27m-[27m0[27m5[27m-[27m0[27m1[27mT[27m1[27m3[27m:[27m0[27m0[27m:[27m0[27m0[27mZ[27m"[27m,[1B[27m [27m [27m [27m [27m [27m [27m"[27mc[27ma[27mt[27me[27mg[27mo[27mr[27my[27m"[27m:[27m [27m"[27mc[27mo[27mn[27mf[27me[27mr[27me[27mn[27mc[27me[27m"[1B[27m [27m [27m [27m [27m}[?2004l
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ± [49m[33m[39m [K[?1h=[?2004h[7mcurl -i -X POST http://localhost:3000/api/v1/events \[27m
+[7m  -H "Content-Type: application/json" \[27m[K
+[7m  -H "Authorization: Bearer '"$ATTENDEE_TOKEN"'" \[27m[K
+[7m  -d '{[27m[K
+[7m    "event": {[27m[K
+[7m      "title": "Unauthorized Attendee Event",[27m[K
+[7m      "description": "This should not be allowed",[27m[K
+[7m      "venue": "Test Venue, Mumbai",[27m[K
+[7m      "starts_at": "2026-05-01T10:00:00Z",[27m[K
+[7m      "ends_at": "2026-05-01T13:00:00Z",[27m[K
+[7m      "category": "conference"[27m[K
+[7m    }[27m[K[11A[2C[27mc[27mu[27mr[27ml[27m [27m-[27mi[27m [27m-[27mX[27m [27mP[27mO[27mS[27mT[27m [27mh[27mt[27mt[27mp[27m:[27m/[27m/[27ml[27mo[27mc[27ma[27ml[27mh[27mo[27ms[27mt[27m:[27m3[27m0[27m0[27m0[27m/[27ma[27mp[27mi[27m/[27mv[27m1[27m/[27me[27mv[27me[27mn[27mt[27ms[27m [27m\[1B[27m [27m [27m-[27mH[27m [27m"[27mC[27mo[27mn[27mt[27me[27mn[27mt[27m-[27mT[27my[27mp[27me[27m:[27m [27ma[27mp[27mp[27ml[27mi[27mc[27ma[27mt[27mi[27mo[27mn[27m/[27mj[27ms[27mo[27mn[27m"[27m [27m\[1B[27m [27m [27m-[27mH[27m [27m"[27mA[27mu[27mt[27mh[27mo[27mr[27mi[27mz[27ma[27mt[27mi[27mo[27mn[27m:[27m [27mB[27me[27ma[27mr[27me[27mr[27m [27m'[27m"[27m$[27mA[27mT[27mT[27mE[27mN[27mD[27mE[27mE[27m_[27mT[27mO[27mK[27mE[27mN[27m"[27m'[27m"[27m [27m\[1B[27m [27m [27m-[27md[27m [27m'[27m{[1B[27m [27m [27m [27m [27m"[27me[27mv[27me[27mn[27mt[27m"[27m:[27m [27m{[1B[27m [27m [27m [27m [27m [27m [27m"[27mt[27mi[27mt[27ml[27me[27m"[27m:[27m [27m"[27mU[27mn[27ma[27mu[27mt[27mh[27mo[27mr[27mi[27mz[27me[27md[27m [27mA[27mt[27mt[27me[27mn[27md[27me[27me[27m [27mE[27mv[27me[27mn[27mt[27m"[27m,[1B[27m [27m [27m [27m [27m [27m [27m"[27md[27me[27ms[27mc[27mr[27mi[27mp[27mt[27mi[27mo[27mn[27m"[27m:[27m [27m"[27mT[27mh[27mi[27ms[27m [27ms[27mh[27mo[27mu[27ml[27md[27m [27mn[27mo[27mt[27m [27mb[27me[27m [27ma[27ml[27ml[27mo[27mw[27me[27md[27m"[27m,[1B[27m [27m [27m [27m [27m [27m [27m"[27mv[27me[27mn[27mu[27me[27m"[27m:[27m [27m"[27mT[27me[27ms[27mt[27m [27mV[27me[27mn[27mu[27me[27m,[27m [27mM[27mu[27mm[27mb[27ma[27mi[27m"[27m,[1B[27m [27m [27m [27m [27m [27m [27m"[27ms[27mt[27ma[27mr[27mt[27ms[27m_[27ma[27mt[27m"[27m:[27m [27m"[27m2[27m0[27m2[27m6[27m-[27m0[27m5[27m-[27m0[27m1[27mT[27m1[27m0[27m:[27m0[27m0[27m:[27m0[27m0[27mZ[27m"[27m,[1B[27m [27m [27m [27m [27m [27m [27m"[27me[27mn[27md[27ms[27m_[27ma[27mt[27m"[27m:[27m [27m"[27m2[27m0[27m2[27m6[27m-[27m0[27m5[27m-[27m0[27m1[27mT[27m1[27m3[27m:[27m0[27m0[27m:[27m0[27m0[27mZ[27m"[27m,[1B[27m [27m [27m [27m [27m [27m [27m"[27mc[27ma[27mt[27me[27mg[27mo[27mr[27my[27m"[27m:[27m [27m"[27mc[27mo[27mn[27mf[27me[27mr[27me[27mn[27mc[27me[27m"[1B[27m [27m [27m [27m [27m}[?1l>[?2004l
+[0m[27m[24m[Jquote> [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[Jquote> [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[Jquote> [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[Jquote> [K[?1h=[?2004hq[?1l>[?2004l
+[0m[27m[24m[Jquote> [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[Jquote> [K[?1h=[?2004heexit[?1l>[?2004l
+[0m[27m[24m[Jquote> [K[?1h=[?2004heexit[?1l>[?2004l
+[0m[27m[24m[Jquote> [K[?1h=[?2004h[?2004l
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\^C[0m[27m[24m[J[39m[0m[49m[K[?1h=[?2004h[K[K[?1l>[?2004l[K
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ± [49m[33m[39m [K[?1h=[?2004h[?1l>[?2004l
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\
+[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ± [49m[33m[39m [K[?1h=[?2004h[?1l>[?2004l
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ± [49m[33m[39m [K[?1h=[?2004hrrails c[?1l>[?2004l
+]2;rails c]1;railsLoading development environment (Rails 7.1.6)
+[0G[?2004h[1] pry(main)> [7mcurl -i -X POST http://localhost:3000/api/v1/events \[27m
+[7m  -H "Content-Type: application/json" \[27m
+[7m  -H "Authorization: Bearer '"$ATTENDEE_TOKEN"'" \[27m
+[7m  -d '{[27m
+[7m    "event": {[27m
+[7m      "title": "Unauthorized Attendee Event",[27m
+[7m      "description": "This should not be allowed",[27m
+[7m      "venue": "Test Venue, Mumbai",[27m
+[7m      "starts_at": "2026-05-01T10:00:00Z",[27m
+[7m      "ends_at": "2026-05-01T13:00:00Z",[27m
+[7m      "category": "conference"[27m
+[7m    }[27m[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[Ccurl -i -X POST http://localhost:3000/api/v1/events \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer '"$ATTENDEE_TOKEN"'" \
+  -d '{
+    "event": {
+      "title": "Unauthorized Attendee Event",
+      "description": "This should not be allowed",
+      "venue": "Test Venue, Mumbai",
+      "starts_at": "2026-05-01T10:00:00Z",
+      "ends_at": "2026-05-01T13:00:00Z",
+      "category": "conference"
+    }
+[?2004l[6A[0G[1] pry(main)> curl -i -[1;34;4mX[0m [1;34;4mPOST[0m [35mhttp[0m:[35m[1;35m/[0m[35m[1;35m/[0m[35m[0m[35mlocalhost[0m:[1;34m3000[0m/api/v1/events \
+-[1;34;4mH[0m [31m[1;31m"[0m[31mContent-Type: application/json[1;31m"[0m[31m[0m \
+-[1;34;4mH[0m [31m[1;31m"[0m[31mAuthorization: Bearer '[1;31m"[0m[31m[0m[1;32m$ATTENDEE_TOKEN[0m[31m[1;31m"[0m[31m'[1;31m"[0m[31m[0m \
+-d [31m[1;31m'[0m[31m{
+    "event": {
+      "title": "Unauthorized Attendee Event",
+      "description": "This should not be allowed",
+      "venue": "Test Venue, Mumbai",
+      "starts_at": "2026-05-01T10:00:00Z",
+      "ends_at": "2026-05-01T13:00:00Z",
+      "category": "conference"
+    }[0m      [6B[0GSyntaxError: unexpected unary-, expecting `do' or '{' or '('
+curl -i -X POST http://localhost:3000/...
+        ^
+[?2004h[1] pry(main)> eix[K[Kxit
+[?2004l[1A[0G[1] pry(main)> exit[1B[0G[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ± [49m[33m[39m [K[?1h=[?2004hbbundle eec   xec rspec [?1l>[?2004l
+]2;bundle exec rspec]1;bundle[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m[31mF[0m
+
+Failures:
+
+  1) Api::V1::BookmarksController POST /api/v1/events/:event_id/bookmark allows an attendee to bookmark an event
+     [31mFailure/Error: [0m[32mlet[0m([33m:organizer[0m) { create([33m:user[0m, [33m:organizer[0m) }[0m
+     [31m[0m
+     [31mActiveRecord::StatementInvalid:[0m
+     [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+     [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [31m                               ^[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:4:in `block (2 levels) in <top (required)>'[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:7:in `block (2 levels) in <top (required)>'[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:16:in `block (3 levels) in <top (required)>'[0m
+     [36m# ------------------[0m
+     [36m# --- Caused by: ---[0m
+     [36m# PG::UndefinedTable:[0m
+     [36m#   ERROR:  relation "users" does not exist[0m
+     [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [36m#                                ^[0m
+     [36m#   ./spec/controllers/bookmarks_controller_spec.rb:4:in `block (2 levels) in <top (required)>'[0m
+
+  2) Api::V1::BookmarksController POST /api/v1/events/:event_id/bookmark rejects duplicate bookmarks
+     [31mFailure/Error: [0m[32mlet[0m([33m:attendee[0m) { create([33m:user[0m) }[0m
+     [31m[0m
+     [31mActiveRecord::StatementInvalid:[0m
+     [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+     [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [31m                               ^[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:5:in `block (2 levels) in <top (required)>'[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:23:in `block (3 levels) in <top (required)>'[0m
+     [36m# ------------------[0m
+     [36m# --- Caused by: ---[0m
+     [36m# PG::UndefinedTable:[0m
+     [36m#   ERROR:  relation "users" does not exist[0m
+     [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [36m#                                ^[0m
+     [36m#   ./spec/controllers/bookmarks_controller_spec.rb:5:in `block (2 levels) in <top (required)>'[0m
+
+  3) Api::V1::BookmarksController POST /api/v1/events/:event_id/bookmark forbids an organizer from bookmarking an event
+     [31mFailure/Error: [0m[32mlet[0m([33m:organizer[0m) { create([33m:user[0m, [33m:organizer[0m) }[0m
+     [31m[0m
+     [31mActiveRecord::StatementInvalid:[0m
+     [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+     [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [31m                               ^[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:4:in `block (2 levels) in <top (required)>'[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:7:in `block (2 levels) in <top (required)>'[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:32:in `block (3 levels) in <top (required)>'[0m
+     [36m# ------------------[0m
+     [36m# --- Caused by: ---[0m
+     [36m# PG::UndefinedTable:[0m
+     [36m#   ERROR:  relation "users" does not exist[0m
+     [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [36m#                                ^[0m
+     [36m#   ./spec/controllers/bookmarks_controller_spec.rb:4:in `block (2 levels) in <top (required)>'[0m
+
+  4) Api::V1::BookmarksController POST /api/v1/events/:event_id/bookmark rejects unauthenticated requests
+     [31mFailure/Error: [0m[32mlet[0m([33m:organizer[0m) { create([33m:user[0m, [33m:organizer[0m) }[0m
+     [31m[0m
+     [31mActiveRecord::StatementInvalid:[0m
+     [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+     [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [31m                               ^[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:4:in `block (2 levels) in <top (required)>'[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:7:in `block (2 levels) in <top (required)>'[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:39:in `block (3 levels) in <top (required)>'[0m
+     [36m# ------------------[0m
+     [36m# --- Caused by: ---[0m
+     [36m# PG::UndefinedTable:[0m
+     [36m#   ERROR:  relation "users" does not exist[0m
+     [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [36m#                                ^[0m
+     [36m#   ./spec/controllers/bookmarks_controller_spec.rb:4:in `block (2 levels) in <top (required)>'[0m
+
+  5) Api::V1::BookmarksController DELETE /api/v1/events/:event_id/bookmark allows an attendee to remove a bookmark
+     [31mFailure/Error: [0m[32mlet[0m([33m:attendee[0m) { create([33m:user[0m) }[0m
+     [31m[0m
+     [31mActiveRecord::StatementInvalid:[0m
+     [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+     [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [31m                               ^[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:5:in `block (2 levels) in <top (required)>'[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:48:in `block (3 levels) in <top (required)>'[0m
+     [36m# ------------------[0m
+     [36m# --- Caused by: ---[0m
+     [36m# PG::UndefinedTable:[0m
+     [36m#   ERROR:  relation "users" does not exist[0m
+     [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [36m#                                ^[0m
+     [36m#   ./spec/controllers/bookmarks_controller_spec.rb:5:in `block (2 levels) in <top (required)>'[0m
+
+  6) Api::V1::BookmarksController DELETE /api/v1/events/:event_id/bookmark returns not found when the bookmark does not exist
+     [31mFailure/Error: [0m[32mlet[0m([33m:organizer[0m) { create([33m:user[0m, [33m:organizer[0m) }[0m
+     [31m[0m
+     [31mActiveRecord::StatementInvalid:[0m
+     [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+     [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [31m                               ^[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:4:in `block (2 levels) in <top (required)>'[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:7:in `block (2 levels) in <top (required)>'[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:57:in `block (3 levels) in <top (required)>'[0m
+     [36m# ------------------[0m
+     [36m# --- Caused by: ---[0m
+     [36m# PG::UndefinedTable:[0m
+     [36m#   ERROR:  relation "users" does not exist[0m
+     [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [36m#                                ^[0m
+     [36m#   ./spec/controllers/bookmarks_controller_spec.rb:4:in `block (2 levels) in <top (required)>'[0m
+
+  7) Api::V1::BookmarksController GET /api/v1/bookmarks lists the current attendee bookmarks
+     [31mFailure/Error: [0m[32mlet[0m([33m:attendee[0m) { create([33m:user[0m) }[0m
+     [31m[0m
+     [31mActiveRecord::StatementInvalid:[0m
+     [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+     [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [31m                               ^[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:5:in `block (2 levels) in <top (required)>'[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:66:in `block (3 levels) in <top (required)>'[0m
+     [36m# ------------------[0m
+     [36m# --- Caused by: ---[0m
+     [36m# PG::UndefinedTable:[0m
+     [36m#   ERROR:  relation "users" does not exist[0m
+     [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [36m#                                ^[0m
+     [36m#   ./spec/controllers/bookmarks_controller_spec.rb:5:in `block (2 levels) in <top (required)>'[0m
+
+  8) Api::V1::BookmarksController GET /api/v1/bookmarks forbids organizers from listing bookmarks
+     [31mFailure/Error: [0m[32mlet[0m([33m:organizer[0m) { create([33m:user[0m, [33m:organizer[0m) }[0m
+     [31m[0m
+     [31mActiveRecord::StatementInvalid:[0m
+     [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+     [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [31m                               ^[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:4:in `block (2 levels) in <top (required)>'[0m
+     [36m# ./spec/controllers/bookmarks_controller_spec.rb:79:in `block (3 levels) in <top (required)>'[0m
+     [36m# ------------------[0m
+     [36m# --- Caused by: ---[0m
+     [36m# PG::UndefinedTable:[0m
+     [36m#   ERROR:  relation "users" does not exist[0m
+     [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+     [36m#                                ^[0m
+     [36m#   ./spec/controllers/bookmarks_controller_spec.rb:4:in `block (2 levels) in <top (required)>'[0m
+
+  9) Api::V1::EventsController GET /api/v1/events returns published upcoming events
+     [31mFailure/Error: [0mcreate([33m:event[0m, [35mstatus[0m: [31m[1;31m"[0m[31mpublished[1;31m"[0m[31m[0m, [35mstarts_at[0m: [1;34m1[0m.week.from_now, [35mends_at[0m: [1;34m1[0m.week.from_now + [1;34m3[0m.hours)[0m
+     [31m[0m
+     [31mActiveRecord::StatementInvalid:[0m
+     [31m  PG::UndefinedTable: ERROR:  relation "events" does not exist[0m
+     [31m  LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+     [31m                               ^[0m
+     [36m# ./spec/controllers/events_controller_spec.rb:14:in `block (3 levels) in <main>'[0m
+     [36m# ------------------[0m
+     [36m# --- Caused by: ---[0m
+     [36m# PG::UndefinedTable:[0m
+     [36m#   ERROR:  relation "events" does not exist[0m
+     [36m#   LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+     [36m#                                ^[0m
+     [36m#   ./spec/controllers/events_controller_spec.rb:14:in `block (3 levels) in <main>'[0m
+
+  10) Api::V1::EventsController GET /api/v1/events includes bookmark_count for the owning organizer only
+      [31mFailure/Error: [0m[32mlet[0m([33m:organizer[0m) { create([33m:user[0m, [33m:organizer[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:25:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "users" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+
+  11) Api::V1::EventsController GET /api/v1/events does not include bookmark_count for attendees
+      [31mFailure/Error: [0m[32mlet[0m([33m:organizer[0m) { create([33m:user[0m, [33m:organizer[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:35:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "users" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+
+  12) Api::V1::EventsController GET /api/v1/events/:id includes bookmark_count for the owning organizer
+      [31mFailure/Error: [0m[32mlet[0m([33m:organizer[0m) { create([33m:user[0m, [33m:organizer[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:47:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "users" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+
+  13) Api::V1::EventsController GET /api/v1/events/:id does not include bookmark_count for attendees
+      [31mFailure/Error: [0m[32mlet[0m([33m:organizer[0m) { create([33m:user[0m, [33m:organizer[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:58:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "users" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+
+  14) Api::V1::EventsController POST /api/v1/events allows an organizer to create an event
+      [31mFailure/Error: [0m[32mlet[0m([33m:organizer[0m) { create([33m:user[0m, [33m:organizer[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:83:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "users" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+
+  15) Api::V1::EventsController POST /api/v1/events forbids an attendee from creating an event
+      [31mFailure/Error: [0m[32mlet[0m([33m:attendee[0m) { create([33m:user[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:5:in `block (2 levels) in <main>'[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:89:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "users" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/controllers/events_controller_spec.rb:5:in `block (2 levels) in <main>'[0m
+
+  16) Api::V1::EventsController PUT /api/v1/events/:id allows the owning organizer to update an event
+      [31mFailure/Error: [0m[32mlet[0m([33m:organizer[0m) { create([33m:user[0m, [33m:organizer[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:98:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "users" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+
+  17) Api::V1::EventsController PUT /api/v1/events/:id forbids another organizer from updating an event
+      [31mFailure/Error: [0mother_organizer = create([33m:user[0m, [33m:organizer[0m)[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:108:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "users" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/controllers/events_controller_spec.rb:108:in `block (3 levels) in <main>'[0m
+
+  18) Api::V1::EventsController PUT /api/v1/events/:id forbids an attendee from updating an event
+      [31mFailure/Error: [0m[32mlet[0m([33m:organizer[0m) { create([33m:user[0m, [33m:organizer[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:120:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "users" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+
+  19) Api::V1::EventsController DELETE /api/v1/events/:id allows the owning organizer to delete an event
+      [31mFailure/Error: [0m[32mlet[0m([33m:organizer[0m) { create([33m:user[0m, [33m:organizer[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:133:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "users" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+
+  20) Api::V1::EventsController DELETE /api/v1/events/:id forbids an attendee from deleting an event
+      [31mFailure/Error: [0m[32mlet[0m([33m:organizer[0m) { create([33m:user[0m, [33m:organizer[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+      [36m# ./spec/controllers/events_controller_spec.rb:141:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "users" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/controllers/events_controller_spec.rb:4:in `block (2 levels) in <main>'[0m
+
+  21) Api::V1::OrdersController GET /api/v1/orders returns orders
+      [31mFailure/Error: [0m[32mlet[0m([33m:attendee[0m) { create([33m:user[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/controllers/orders_controller_spec.rb:5:in `block (2 levels) in <main>'[0m
+      [36m# ./spec/controllers/orders_controller_spec.rb:16:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "users" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/controllers/orders_controller_spec.rb:5:in `block (2 levels) in <main>'[0m
+
+  22) Api::V1::OrdersController GET /api/v1/orders/:id returns order details
+      [31mFailure/Error: [0m[32mlet[0m([33m:attendee[0m) { create([33m:user[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/controllers/orders_controller_spec.rb:5:in `block (2 levels) in <main>'[0m
+      [36m# ./spec/controllers/orders_controller_spec.rb:28:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "users" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/controllers/orders_controller_spec.rb:5:in `block (2 levels) in <main>'[0m
+
+  23) Api::V1::OrdersController POST /api/v1/orders/:id/cancel cancels a pending order
+      [31mFailure/Error: [0m[32mlet[0m([33m:attendee[0m) { create([33m:user[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "users" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/controllers/orders_controller_spec.rb:5:in `block (2 levels) in <main>'[0m
+      [36m# ./spec/controllers/orders_controller_spec.rb:38:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "users" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"users"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/controllers/orders_controller_spec.rb:5:in `block (2 levels) in <main>'[0m
+
+  24) Bookmark associations 
+      [31mFailure/Error: [0m[32mit[0m { should belong_to([33m:user[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "bookmarks" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"bookmarks"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/bookmark_spec.rb:5:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "bookmarks" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"bookmarks"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/bookmark_spec.rb:5:in `block (3 levels) in <main>'[0m
+
+  25) Bookmark associations 
+      [31mFailure/Error: [0m[32mit[0m { should belong_to([33m:event[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "bookmarks" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"bookmarks"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/bookmark_spec.rb:6:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "bookmarks" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"bookmarks"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/bookmark_spec.rb:6:in `block (3 levels) in <main>'[0m
+
+  26) Bookmark validations 
+      [31mFailure/Error: [0m[32msubject[0m([33m:bookmark[0m) { create([33m:bookmark[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "bookmarks" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"bookmarks"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/bookmark_spec.rb:10:in `block (3 levels) in <main>'[0m
+      [36m# ./spec/models/bookmark_spec.rb:12:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "bookmarks" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"bookmarks"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/bookmark_spec.rb:10:in `block (3 levels) in <main>'[0m
+
+  27) Event associations 
+      [31mFailure/Error: [0m[32mit[0m { should belong_to([33m:user[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "events" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/event_spec.rb:5:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "events" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/event_spec.rb:5:in `block (3 levels) in <main>'[0m
+
+  28) Event associations 
+      [31mFailure/Error: [0m[32mit[0m { should have_many([33m:ticket_tiers[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "events" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/event_spec.rb:6:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "events" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/event_spec.rb:6:in `block (3 levels) in <main>'[0m
+
+  29) Event associations 
+      [31mFailure/Error: [0m[32mit[0m { should have_many([33m:orders[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "events" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/event_spec.rb:7:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "events" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/event_spec.rb:7:in `block (3 levels) in <main>'[0m
+
+  30) Event validations 
+      [31mFailure/Error: [0m[32mit[0m { should validate_presence_of([33m:title[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "events" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/event_spec.rb:11:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "events" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/event_spec.rb:11:in `block (3 levels) in <main>'[0m
+
+  31) Event#sold_out? returns true when all tickets are sold
+      [31mFailure/Error: [0mevent = create([33m:event[0m)[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "events" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/event_spec.rb:16:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "events" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/event_spec.rb:16:in `block (3 levels) in <main>'[0m
+
+  32) Event#total_tickets sums ticket quantities
+      [31mFailure/Error: [0mevent = create([33m:event[0m)[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "events" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/event_spec.rb:25:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "events" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/event_spec.rb:25:in `block (3 levels) in <main>'[0m
+
+  33) Event scopes returns upcoming published events
+      [31mFailure/Error: [0mpast_event = create([33m:event[0m, [35mstarts_at[0m: [1;34m1[0m.week.ago, [35mends_at[0m: [1;34m1[0m.week.ago + [1;34m3[0m.hours)[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "events" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/event_spec.rb:35:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "events" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"events"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/event_spec.rb:35:in `block (3 levels) in <main>'[0m
+
+  34) Order associations 
+      [31mFailure/Error: [0m[32mit[0m { should belong_to([33m:user[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "orders" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"orders"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/order_spec.rb:5:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "orders" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"orders"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/order_spec.rb:5:in `block (3 levels) in <main>'[0m
+
+  35) Order associations 
+      [31mFailure/Error: [0m[32mit[0m { should belong_to([33m:event[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "orders" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"orders"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/order_spec.rb:6:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "orders" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"orders"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/order_spec.rb:6:in `block (3 levels) in <main>'[0m
+
+  36) Order associations 
+      [31mFailure/Error: [0m[32mit[0m { should have_many([33m:order_items[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "orders" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"orders"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/order_spec.rb:7:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "orders" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"orders"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/order_spec.rb:7:in `block (3 levels) in <main>'[0m
+
+  37) Order associations 
+      [31mFailure/Error: [0m[32mit[0m { should have_one([33m:payment[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "orders" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"orders"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/order_spec.rb:8:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "orders" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"orders"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/order_spec.rb:8:in `block (3 levels) in <main>'[0m
+
+  38) Order validations validates status inclusion
+      [31mFailure/Error: [0morder = build([33m:order[0m, [35mstatus[0m: [31m[1;31m"[0m[31minvalid[1;31m"[0m[31m[0m)[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "orders" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"orders"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/order_spec.rb:13:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "orders" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"orders"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/order_spec.rb:13:in `block (3 levels) in <main>'[0m
+
+  39) Order#confirm! sets status to confirmed
+      [31mFailure/Error: [0morder = create([33m:order[0m)[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "orders" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"orders"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/order_spec.rb:20:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "orders" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"orders"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/order_spec.rb:20:in `block (3 levels) in <main>'[0m
+
+  40) Order#cancel! sets status to cancelled
+      [31mFailure/Error: [0morder = create([33m:order[0m, [35mstatus[0m: [31m[1;31m"[0m[31mconfirmed[1;31m"[0m[31m[0m)[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "orders" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"orders"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/order_spec.rb:28:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "orders" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"orders"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/order_spec.rb:28:in `block (3 levels) in <main>'[0m
+
+  41) TicketTier associations 
+      [31mFailure/Error: [0m[32mit[0m { should belong_to([33m:event[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "ticket_tiers" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/ticket_tier_spec.rb:5:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "ticket_tiers" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/ticket_tier_spec.rb:5:in `block (3 levels) in <main>'[0m
+
+  42) TicketTier associations 
+      [31mFailure/Error: [0m[32mit[0m { should have_many([33m:order_items[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "ticket_tiers" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/ticket_tier_spec.rb:6:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "ticket_tiers" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/ticket_tier_spec.rb:6:in `block (3 levels) in <main>'[0m
+
+  43) TicketTier validations 
+      [31mFailure/Error: [0m[32mit[0m { should validate_presence_of([33m:name[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "ticket_tiers" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/ticket_tier_spec.rb:10:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "ticket_tiers" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/ticket_tier_spec.rb:10:in `block (3 levels) in <main>'[0m
+
+  44) TicketTier validations 
+      [31mFailure/Error: [0m[32mit[0m { should validate_presence_of([33m:price[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "ticket_tiers" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/ticket_tier_spec.rb:11:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "ticket_tiers" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/ticket_tier_spec.rb:11:in `block (3 levels) in <main>'[0m
+
+  45) TicketTier validations 
+      [31mFailure/Error: [0m[32mit[0m { should validate_presence_of([33m:quantity[0m) }[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "ticket_tiers" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/ticket_tier_spec.rb:12:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "ticket_tiers" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/ticket_tier_spec.rb:12:in `block (3 levels) in <main>'[0m
+
+  46) TicketTier#available_quantity calculates correctly
+      [31mFailure/Error: [0mtier = build([33m:ticket_tier[0m, [35mquantity[0m: [1;34m100[0m, [35msold_count[0m: [1;34m30[0m)[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "ticket_tiers" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/ticket_tier_spec.rb:17:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "ticket_tiers" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/ticket_tier_spec.rb:17:in `block (3 levels) in <main>'[0m
+
+  47) TicketTier#reserve_tickets! increments sold_count
+      [31mFailure/Error: [0mtier = create([33m:ticket_tier[0m, [35mquantity[0m: [1;34m100[0m, [35msold_count[0m: [1;34m0[0m)[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "ticket_tiers" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/ticket_tier_spec.rb:24:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "ticket_tiers" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/ticket_tier_spec.rb:24:in `block (3 levels) in <main>'[0m
+
+  48) TicketTier#reserve_tickets! raises when not enough tickets
+      [31mFailure/Error: [0mtier = create([33m:ticket_tier[0m, [35mquantity[0m: [1;34m10[0m, [35msold_count[0m: [1;34m8[0m)[0m
+      [31m[0m
+      [31mActiveRecord::StatementInvalid:[0m
+      [31m  PG::UndefinedTable: ERROR:  relation "ticket_tiers" does not exist[0m
+      [31m  LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [31m                               ^[0m
+      [36m# ./spec/models/ticket_tier_spec.rb:30:in `block (3 levels) in <main>'[0m
+      [36m# ------------------[0m
+      [36m# --- Caused by: ---[0m
+      [36m# PG::UndefinedTable:[0m
+      [36m#   ERROR:  relation "ticket_tiers" does not exist[0m
+      [36m#   LINE 10:  WHERE a.attrelid = '"ticket_tiers"'::regclass[0m
+      [36m#                                ^[0m
+      [36m#   ./spec/models/ticket_tier_spec.rb:30:in `block (3 levels) in <main>'[0m
+
+Finished in 0.16563 seconds (files took 0.88702 seconds to load)
+[31m48 examples, 48 failures[0m
+
+Failed examples:
+
+[31mrspec ./spec/controllers/bookmarks_controller_spec.rb:15[0m [36m# Api::V1::BookmarksController POST /api/v1/events/:event_id/bookmark allows an attendee to bookmark an event[0m
+[31mrspec ./spec/controllers/bookmarks_controller_spec.rb:22[0m [36m# Api::V1::BookmarksController POST /api/v1/events/:event_id/bookmark rejects duplicate bookmarks[0m
+[31mrspec ./spec/controllers/bookmarks_controller_spec.rb:31[0m [36m# Api::V1::BookmarksController POST /api/v1/events/:event_id/bookmark forbids an organizer from bookmarking an event[0m
+[31mrspec ./spec/controllers/bookmarks_controller_spec.rb:38[0m [36m# Api::V1::BookmarksController POST /api/v1/events/:event_id/bookmark rejects unauthenticated requests[0m
+[31mrspec ./spec/controllers/bookmarks_controller_spec.rb:47[0m [36m# Api::V1::BookmarksController DELETE /api/v1/events/:event_id/bookmark allows an attendee to remove a bookmark[0m
+[31mrspec ./spec/controllers/bookmarks_controller_spec.rb:56[0m [36m# Api::V1::BookmarksController DELETE /api/v1/events/:event_id/bookmark returns not found when the bookmark does not exist[0m
+[31mrspec ./spec/controllers/bookmarks_controller_spec.rb:65[0m [36m# Api::V1::BookmarksController GET /api/v1/bookmarks lists the current attendee bookmarks[0m
+[31mrspec ./spec/controllers/bookmarks_controller_spec.rb:78[0m [36m# Api::V1::BookmarksController GET /api/v1/bookmarks forbids organizers from listing bookmarks[0m
+[31mrspec ./spec/controllers/events_controller_spec.rb:13[0m [36m# Api::V1::EventsController GET /api/v1/events returns published upcoming events[0m
+[31mrspec ./spec/controllers/events_controller_spec.rb:24[0m [36m# Api::V1::EventsController GET /api/v1/events includes bookmark_count for the owning organizer only[0m
+[31mrspec ./spec/controllers/events_controller_spec.rb:34[0m [36m# Api::V1::EventsController GET /api/v1/events does not include bookmark_count for attendees[0m
+[31mrspec ./spec/controllers/events_controller_spec.rb:46[0m [36m# Api::V1::EventsController GET /api/v1/events/:id includes bookmark_count for the owning organizer[0m
+[31mrspec ./spec/controllers/events_controller_spec.rb:57[0m [36m# Api::V1::EventsController GET /api/v1/events/:id does not include bookmark_count for attendees[0m
+[31mrspec ./spec/controllers/events_controller_spec.rb:82[0m [36m# Api::V1::EventsController POST /api/v1/events allows an organizer to create an event[0m
+[31mrspec ./spec/controllers/events_controller_spec.rb:88[0m [36m# Api::V1::EventsController POST /api/v1/events forbids an attendee from creating an event[0m
+[31mrspec ./spec/controllers/events_controller_spec.rb:97[0m [36m# Api::V1::EventsController PUT /api/v1/events/:id allows the owning organizer to update an event[0m
+[31mrspec ./spec/controllers/events_controller_spec.rb:107[0m [36m# Api::V1::EventsController PUT /api/v1/events/:id forbids another organizer from updating an event[0m
+[31mrspec ./spec/controllers/events_controller_spec.rb:119[0m [36m# Api::V1::EventsController PUT /api/v1/events/:id forbids an attendee from updating an event[0m
+[31mrspec ./spec/controllers/events_controller_spec.rb:132[0m [36m# Api::V1::EventsController DELETE /api/v1/events/:id allows the owning organizer to delete an event[0m
+[31mrspec ./spec/controllers/events_controller_spec.rb:140[0m [36m# Api::V1::EventsController DELETE /api/v1/events/:id forbids an attendee from deleting an event[0m
+[31mrspec ./spec/controllers/orders_controller_spec.rb:15[0m [36m# Api::V1::OrdersController GET /api/v1/orders returns orders[0m
+[31mrspec ./spec/controllers/orders_controller_spec.rb:27[0m [36m# Api::V1::OrdersController GET /api/v1/orders/:id returns order details[0m
+[31mrspec ./spec/controllers/orders_controller_spec.rb:37[0m [36m# Api::V1::OrdersController POST /api/v1/orders/:id/cancel cancels a pending order[0m
+[31mrspec ./spec/models/bookmark_spec.rb:5[0m [36m# Bookmark associations [0m
+[31mrspec ./spec/models/bookmark_spec.rb:6[0m [36m# Bookmark associations [0m
+[31mrspec ./spec/models/bookmark_spec.rb:12[0m [36m# Bookmark validations [0m
+[31mrspec ./spec/models/event_spec.rb:5[0m [36m# Event associations [0m
+[31mrspec ./spec/models/event_spec.rb:6[0m [36m# Event associations [0m
+[31mrspec ./spec/models/event_spec.rb:7[0m [36m# Event associations [0m
+[31mrspec ./spec/models/event_spec.rb:11[0m [36m# Event validations [0m
+[31mrspec ./spec/models/event_spec.rb:15[0m [36m# Event#sold_out? returns true when all tickets are sold[0m
+[31mrspec ./spec/models/event_spec.rb:24[0m [36m# Event#total_tickets sums ticket quantities[0m
+[31mrspec ./spec/models/event_spec.rb:34[0m [36m# Event scopes returns upcoming published events[0m
+[31mrspec ./spec/models/order_spec.rb:5[0m [36m# Order associations [0m
+[31mrspec ./spec/models/order_spec.rb:6[0m [36m# Order associations [0m
+[31mrspec ./spec/models/order_spec.rb:7[0m [36m# Order associations [0m
+[31mrspec ./spec/models/order_spec.rb:8[0m [36m# Order associations [0m
+[31mrspec ./spec/models/order_spec.rb:12[0m [36m# Order validations validates status inclusion[0m
+[31mrspec ./spec/models/order_spec.rb:19[0m [36m# Order#confirm! sets status to confirmed[0m
+[31mrspec ./spec/models/order_spec.rb:27[0m [36m# Order#cancel! sets status to cancelled[0m
+[31mrspec ./spec/models/ticket_tier_spec.rb:5[0m [36m# TicketTier associations [0m
+[31mrspec ./spec/models/ticket_tier_spec.rb:6[0m [36m# TicketTier associations [0m
+[31mrspec ./spec/models/ticket_tier_spec.rb:10[0m [36m# TicketTier validations [0m
+[31mrspec ./spec/models/ticket_tier_spec.rb:11[0m [36m# TicketTier validations [0m
+[31mrspec ./spec/models/ticket_tier_spec.rb:12[0m [36m# TicketTier validations [0m
+[31mrspec ./spec/models/ticket_tier_spec.rb:16[0m [36m# TicketTier#available_quantity calculates correctly[0m
+[31mrspec ./spec/models/ticket_tier_spec.rb:23[0m [36m# TicketTier#reserve_tickets! increments sold_count[0m
+[31mrspec ./spec/models/ticket_tier_spec.rb:29[0m [36m# TicketTier#reserve_tickets! raises when not enough tickets[0m
+
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ± [49m[33m[39m [K[?1h=[?2004h[7mexport RBENV_VERSION=3.2.2[27m[26D[27me[27mx[27mp[27mo[27mr[27mt[27m [27mR[27mB[27mE[27mN[27mV[27m_[27mV[27mE[27mR[27mS[27mI[27mO[27mN[27m=[27m3[27m.[27m2[27m.[27m2[?1l>[?2004l
+]2;export RBENV_VERSION=3.2.2 ]1;export[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ± [49m[33m[39m [K[?1h=[?2004h[7mexport DATABASE_HOST=/tmp[27m
+[7mexport DATABASE_PORT=5433[27m[K
+[7mexport DATABASE_USER=vivek[27m[K[A[A[21D[27me[27mx[27mp[27mo[27mr[27mt[27m [27mD[27mA[27mT[27mA[27mB[27mA[27mS[27mE[27m_[27mH[27mO[27mS[27mT[27m=[27m/[27mt[27mm[27mp[1B[27me[27mx[27mp[27mo[27mr[27mt[27m [27mD[27mA[27mT[27mA[27mB[27mA[27mS[27mE[27m_[27mP[27mO[27mR[27mT[27m=[27m5[27m4[27m3[27m3[1B[27me[27mx[27mp[27mo[27mr[27mt[27m [27mD[27mA[27mT[27mA[27mB[27mA[27mS[27mE[27m_[27mU[27mS[27mE[27mR[27m=[27mv[27mi[27mv[27me[27mk[?1l>[?2004l
+]2;export DATABASE_HOST=/tmp ; export DATABASE_PORT=5433 ; export DATABASE_USER= ]1;export[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ± [49m[33m[39m [K[?1h=[?2004h[7mbundle exec rspec[27m[17D[27mb[27mu[27mn[27md[27ml[27me[27m [27me[27mx[27me[27mc[27m [27mr[27ms[27mp[27me[27mc[?1l>[?2004l
+]2;bundle exec rspec]1;bundle[32m.[0m/Users/vivek/.rbenv/versions/3.2.2/lib/ruby/gems/3.2.0/gems/actionpack-7.1.6/lib/action_controller/metal/rendering.rb:207: warning: Status code :unprocessable_entity is deprecated and will be removed in a future version of Rack. Please use :unprocessable_content instead.
+/Users/vivek/.rbenv/versions/3.2.2/lib/ruby/gems/3.2.0/gems/rspec-rails-6.1.5/lib/rspec/rails/matchers/have_http_status.rb:219: warning: Status code :unprocessable_entity is deprecated and will be removed in a future version of Rack. Please use :unprocessable_content instead.
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m
+
+Finished in 4.66 seconds (files took 0.95097 seconds to load)
+[32m48 examples, 0 failures[0m
+
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ± [49m[33m[39m [K[?1h=[?2004h   git config --global credential.helper osxkeychain                                             rails routes | grep user_notes[30Dbundle exec rspec ./spec/models/user_note_spec.rb[49Dgit commit -m"bugs controller rspec"             [13D[32Dadd .gitignore spec/ config/    [32DEDITOR="vim" rails credentials:edit --environment=test[54DRAILS_ENV=test EDITOR="code --wait" rails cred[3Cials:edit
+[K[A[63C[58DEDITOR="vim[23P[24C --environment=test    [1B[K[A[59C[54Dgit add .gitignore spec/ config/                      [22D[28Dcommit -m"bugs controller rspec"[36Dbundle exec rspec ./spec/models/user_note_spec.rb[49Drails routes | grep [12P[9Cs                   [19D[30Dbundle exec rspec ./spec/requests/user_notes_spec.rb[52Dgit commit -m"user notes rspec"                     [21D[?2004l[1B[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ± [49m[33m[39m [K[?1h=[?2004hbbundle exec rspec [?1l>[?2004l
+]2;bundle exec rspec]1;bundle[32m.[0m/Users/vivek/.rbenv/versions/3.2.2/lib/ruby/gems/3.2.0/gems/actionpack-7.1.6/lib/action_controller/metal/rendering.rb:207: warning: Status code :unprocessable_entity is deprecated and will be removed in a future version of Rack. Please use :unprocessable_content instead.
+/Users/vivek/.rbenv/versions/3.2.2/lib/ruby/gems/3.2.0/gems/rspec-rails-6.1.5/lib/rspec/rails/matchers/have_http_status.rb:219: warning: Status code :unprocessable_entity is deprecated and will be removed in a future version of Rack. Please use :unprocessable_content instead.
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m
+
+Finished in 4.69 seconds (files took 1.01 seconds to load)
+[32m48 examples, 0 failures[0m
+
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ± [49m[33m[39m [K[?1h=[?2004hggit status[?1l>[?2004l
+]2;git status]1;gitOn branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   .rspec_status[m
+	[31mmodified:   REVIEW.md[m
+	[31mmodified:   app/controllers/api/v1/events_controller.rb[m
+	[31mmodified:   app/controllers/application_controller.rb[m
+	[31mmodified:   app/models/event.rb[m
+	[31mmodified:   app/models/user.rb[m
+	[31mmodified:   config/routes.rb[m
+	[31mmodified:   db/schema.rb[m
+	[31mmodified:   spec/controllers/events_controller_spec.rb[m
+	[31mmodified:   spec/factories/factories.rb[m
+	[31mmodified:   terminal_log.tx[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mapp/controllers/api/v1/bookmarks_controller.rb[m
+	[31mapp/models/bookmark.rb[m
+	[31mdb/migrate/[m
+	[31mspec/controllers/bookmarks_controller_spec.rb[m
+	[31mspec/models/bookmark_spec.rb[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ± [49m[33m[39m [K[?1h=[?2004hggit add .[?1l>[?2004l
+]2;git add .]1;git[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ✚ [49m[33m[39m [K[?1h=[?2004hggit status[?1l>[?2004l
+]2;git status]1;gitOn branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mmodified:   .rspec_status[m
+	[32mmodified:   REVIEW.md[m
+	[32mnew file:   app/controllers/api/v1/bookmarks_controller.rb[m
+	[32mmodified:   app/controllers/api/v1/events_controller.rb[m
+	[32mmodified:   app/controllers/application_controller.rb[m
+	[32mnew file:   app/models/bookmark.rb[m
+	[32mmodified:   app/models/event.rb[m
+	[32mmodified:   app/models/user.rb[m
+	[32mmodified:   config/routes.rb[m
+	[32mnew file:   db/migrate/20260404170000_create_bookmarks.rb[m
+	[32mmodified:   db/schema.rb[m
+	[32mnew file:   spec/controllers/bookmarks_controller_spec.rb[m
+	[32mmodified:   spec/controllers/events_controller_spec.rb[m
+	[32mmodified:   spec/factories/factories.rb[m
+	[32mnew file:   spec/models/bookmark_spec.rb[m
+	[32mmodified:   terminal_log.tx[m
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   terminal_log.tx[m
+
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ±✚ [49m[33m[39m [K[?1h=[?2004hggit add terminal_log.tx[1m [0m[0m [?1l>[?2004l
+]2;git add terminal_log.tx]1;git[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ✚ [49m[33m[39m [K[?1h=[?2004hiigt  i  ggit status[?1l>[?2004l
+]2;git status]1;gitOn branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mmodified:   .rspec_status[m
+	[32mmodified:   REVIEW.md[m
+	[32mnew file:   app/controllers/api/v1/bookmarks_controller.rb[m
+	[32mmodified:   app/controllers/api/v1/events_controller.rb[m
+	[32mmodified:   app/controllers/application_controller.rb[m
+	[32mnew file:   app/models/bookmark.rb[m
+	[32mmodified:   app/models/event.rb[m
+	[32mmodified:   app/models/user.rb[m
+	[32mmodified:   config/routes.rb[m
+	[32mnew file:   db/migrate/20260404170000_create_bookmarks.rb[m
+	[32mmodified:   db/schema.rb[m
+	[32mnew file:   spec/controllers/bookmarks_controller_spec.rb[m
+	[32mmodified:   spec/controllers/events_controller_spec.rb[m
+	[32mmodified:   spec/factories/factories.rb[m
+	[32mnew file:   spec/models/bookmark_spec.rb[m
+	[32mmodified:   terminal_log.tx[m
+
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ✚ [49m[33m[39m [K[?1h=[?2004hiigt i  ggit commit -m"[7mI[7mmplement event bookmark wishlist API, DB uniqueness, organize[7mr[7m bookmark counts, and tests[27m"[K[A[10D[27mI[27mm[27mp[27ml[27me[27mm[27me[27mn[27mt[27m [27me[27mv[27me[27mn[27mt[27m [27mb[27mo[27mo[27mk[27mm[27ma[27mr[27mk[27m [27mw[27mi[27ms[27mh[27ml[27mi[27ms[27mt[27m [27mA[27mP[27mI[27m,[27m [27mD[27mB[27m [27mu[27mn[27mi[27mq[27mu[27me[27mn[27me[27ms[27ms[27m,[27m [27mo[27mr[27mg[27ma[27mn[27mi[27mz[27mer[27m [27mb[27mo[27mo[27mk[27mm[27ma[27mr[27mk[27m [27mc[27mo[27mu[27mn[27mt[27ms[27m,[27m [27ma[27mn[27md[27m [27mt[27me[27ms[27mt[27ms[?1l>[?2004l
+[0m[27m[24m[Jdquote> [K[?1h=[?2004h[?2004l
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ±✚ [49m[33m[39m [K[?1h=[?2004hgit commit -mImplement event bookmark wishlist API, DB uniqueness, organizer bookmark counts, and tests"[K[A[20Dstatus[K[1B[K[A[18Cadd terminal_log.tx[19Dstatus             [13Dadd . status[10Dbundle exec rspec [?2004l[1B[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\^C[0m[27m[24m[J[39m[0m[49m[K[?1h=[?2004h[K[?2004l[K
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\^C[0m[27m[24m[J[39m[0m[49m[K[?1h=[?2004h[K[?2004l[K
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\^C[0m[27m[24m[J[39m[0m[49m[K[?1h=[?2004h[K[K[?1l>[?2004l[K
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ±✚ [49m[33m[39m [K[?1h=[?2004h[?1l>[?2004l
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\
+[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ±✚ [49m[33m[39m [K[?1h=[?2004h[?1l>[?2004l
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ±✚ [49m[33m[39m [K[?1h=[?2004hggit status[?1l>[?2004l
+]2;git status]1;gitOn branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mmodified:   .rspec_status[m
+	[32mmodified:   REVIEW.md[m
+	[32mnew file:   app/controllers/api/v1/bookmarks_controller.rb[m
+	[32mmodified:   app/controllers/api/v1/events_controller.rb[m
+	[32mmodified:   app/controllers/application_controller.rb[m
+	[32mnew file:   app/models/bookmark.rb[m
+	[32mmodified:   app/models/event.rb[m
+	[32mmodified:   app/models/user.rb[m
+	[32mmodified:   config/routes.rb[m
+	[32mnew file:   db/migrate/20260404170000_create_bookmarks.rb[m
+	[32mmodified:   db/schema.rb[m
+	[32mnew file:   spec/controllers/bookmarks_controller_spec.rb[m
+	[32mmodified:   spec/controllers/events_controller_spec.rb[m
+	[32mmodified:   spec/factories/factories.rb[m
+	[32mnew file:   spec/models/bookmark_spec.rb[m
+	[32mmodified:   terminal_log.tx[m
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   terminal_log.tx[m
+
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ±✚ [49m[33m[39m [K[?1h=[?2004hggit add terminal_log.tx[1m [0m[0m [?1l>[?2004l
+]2;git add terminal_log.tx]1;git[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ✚ [49m[33m[39m [K[?1h=[?2004hggit status[?1l>[?2004l
+]2;git status]1;gitOn branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mmodified:   .rspec_status[m
+	[32mmodified:   REVIEW.md[m
+	[32mnew file:   app/controllers/api/v1/bookmarks_controller.rb[m
+	[32mmodified:   app/controllers/api/v1/events_controller.rb[m
+	[32mmodified:   app/controllers/application_controller.rb[m
+	[32mnew file:   app/models/bookmark.rb[m
+	[32mmodified:   app/models/event.rb[m
+	[32mmodified:   app/models/user.rb[m
+	[32mmodified:   config/routes.rb[m
+	[32mnew file:   db/migrate/20260404170000_create_bookmarks.rb[m
+	[32mmodified:   db/schema.rb[m
+	[32mnew file:   spec/controllers/bookmarks_controller_spec.rb[m
+	[32mmodified:   spec/controllers/events_controller_spec.rb[m
+	[32mmodified:   spec/factories/factories.rb[m
+	[32mnew file:   spec/models/bookmark_spec.rb[m
+	[32mmodified:   terminal_log.tx[m
+
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ✚ [49m[33m[39m [K[?1h=[?2004hggit commt it -m""[7mI[7mmplement event bookmark wishlist API, DB uniqueness, organiz[7me[7mr bookmark counts, and tests[27m"[K[A[10D[27mI[27mm[27mp[27ml[27me[27mm[27me[27mn[27mt[27m [27me[27mv[27me[27mn[27mt[27m [27mb[27mo[27mo[27mk[27mm[27ma[27mr[27mk[27m [27mw[27mi[27ms[27mh[27ml[27mi[27ms[27mt[27m [27mA[27mP[27mI[27m,[27m [27mD[27mB[27m [27mu[27mn[27mi[27mq[27mu[27me[27mn[27me[27ms[27ms[27m,[27m [27mo[27mr[27mg[27ma[27mn[27mi[27mze[27mr[27m [27mb[27mo[27mo[27mk[27mm[27ma[27mr[27mk[27m [27mc[27mo[27mu[27mn[27mt[27ms[27m,[27m [27ma[27mn[27md[27m [27mt[27me[27ms[27mt[27ms[1C[?2004l
+[1m[7m%[27m[1m[0m                                                                                ]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-]2;vivek@viveks-MacBook-Air]1;..t-assessment-]7;file://viveks-MacBook-Air.local/Users/vivek/Downloads/Assesment/eventnest-assessment-\[0m[27m[24m[J[39m[0m[49m[40m[39m [31m✘[40m[39m vivek@viveks-MacBook-Air [44m[30m[30m ~/Downloads/Assesment/eventnest-assessment- [43m[34m[30m ↱ main ✚ [49m[33m[39m [K[?1h=[?2004hgit status

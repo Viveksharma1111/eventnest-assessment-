@@ -2,6 +2,8 @@ class Event < ApplicationRecord
   belongs_to :user
   has_many :ticket_tiers, dependent: :destroy
   has_many :orders
+  has_many :bookmarks, dependent: :destroy
+  has_many :bookmarking_users, through: :bookmarks, source: :user
 
   validates :title, presence: true
 
@@ -23,6 +25,10 @@ class Event < ApplicationRecord
 
   def sold_out?
     total_sold >= total_tickets
+  end
+
+  def bookmark_count
+    bookmarks.count
   end
 
   def geocode_venue
